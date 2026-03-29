@@ -19,3 +19,31 @@
 | HU06 | Visualizar detalle de coleccionista | Como usuario quiero ver el detalle de un coleccionista para conocer su información y su colección de álbumes. |
 | HU07 | Crear un álbum | Como usuario quiero crear un nuevo álbum para registrar información de nuevos álbumes en la aplicación. |
 | HU09 | Comentar un álbum | Como usuario quiero agregar comentarios a un álbum para compartir mi opinión sobre él. |
+
+## Organización del equipo
+
+### Franja de reunión semanal
+
+El equipo definió como franja oficial de reunión los **lunes de 7:00 p.m. a 9:00 p.m. (hora Colombia)**, siguiendo la franja sugerida por el curso.
+
+En esta sesión se realizará:
+- Seguimiento del avance del sprint.
+- Revisión de bloqueos del equipo.
+- Planeación de tareas para la semana.
+- Revisión del backlog y prioridades.
+
+### Sesiones adicionales de trabajo
+
+Adicionalmente, el equipo podrá realizar sesiones de trabajo adicionales cuando sea necesario:
+
+- Martes: 7:00 p.m. – 9:00 p.m.
+- Sábados: 11:00 a.m. – 1:00 p.m.
+
+### Reglas de trabajo del equipo
+
+- Asistir puntualmente a las sesiones de trabajo acordadas.
+- Mantener comunicación constante entre los miembros del equipo.
+- Informar con anticipación si no se puede asistir a una reunión.
+- Revisar previamente el material del curso antes de cada sesión.
+- Apoyar a los compañeros en caso de bloqueos técnicos o conceptuales.
+- Mantener actualizado el repositorio y la documentación del proyecto.
