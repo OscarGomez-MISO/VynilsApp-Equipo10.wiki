@@ -9,11 +9,6 @@
 
 ## Historias de Usuario Seleccionadas
 
-Para el desarrollo de la versión móvil de la aplicación **Vinilos**, se seleccionaron ocho historias de usuario.  
-Las primeras seis corresponden a las funcionalidades principales del sistema y las dos adicionales fueron escogidas del conjunto de historias opcionales.
-
-## Historias de Usuario Seleccionadas
-
 | ID   | Historia de Usuario | Descripción |
 |------|---------------------|-------------|
 | HU01 | Visualizar listado de álbumes | Como usuario quiero ver el listado de álbumes disponibles para conocer la información de los álbumes registrados en la aplicación. |
