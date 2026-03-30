@@ -7,5 +7,5 @@
 - Antes de ingresar a una entrega en Coursera verificar si es individual o grupal y si tiene 1 o más intentos para no afectar la nota del equipo.
 
 
-###MECÁNICA DE TRABAJO
+### MECÁNICA DE TRABAJO
 Desarrollaremos dos sesiones de trabajo por semana, la primera se realizará los martes de 7:00pm a 9:00pm donde revisaremos las actividades de la semana y se acordará la distribución y la segunda se realizarán los sábados de 11:00 am a 1:00pm para finalizar los pendientes y organizar la entrega de la semana.
