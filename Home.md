@@ -15,6 +15,7 @@ Wiki VynilsApp-Equipo10
 
 - [Franjas Reunion Equipo](./Franjas)
 - [Inception](./Inception)
+- [Inception](./Inception-Semana2)
 - [Sprint 1](./Sprint-1)
 - [Sprint 2](./Sprint-2)
 - [Sprint 3](./Sprint-3)
