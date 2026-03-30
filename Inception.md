@@ -17,8 +17,8 @@
 | [HU04](HU04) | Visualizar detalle de artista | Como usuario quiero ver el detalle de un artista para conocer su información y los álbumes asociados. | Juan Cuevas |
 | [HU05](HU05) | Visualizar listado de coleccionistas | Como usuario quiero ver el listado de coleccionistas registrados en la aplicación. | Fabio Guaidia |
 | [HU06](HU06) | Visualizar detalle de coleccionista | Como usuario quiero ver el detalle de un coleccionista para conocer su información y su colección de álbumes. | Fabio Guaidia |
-| [HU07](HU07) | Crear un álbum | Como usuario quiero crear un nuevo álbum para registrar información de nuevos álbumes en la aplicación. | Oscar Gomez |
-| [HU09](HU09) | Comentar un álbum | Como usuario quiero agregar comentarios a un álbum para compartir mi opinión sobre él. | Oscar Gomez |
+| [HU07](HU07) | Crear un álbum | Como coleccionista quiero crear un nuevo álbum para registrar información de nuevos álbumes en la aplicación. | Oscar Gomez |
+| [HU09](HU09) | Comentar un álbum | Como coleccionista quiero agregar comentarios a un álbum para compartir mi opinión sobre él. | Oscar Gomez |
 
 ## Organización del equipo
 
