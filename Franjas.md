@@ -1,4 +1,4 @@
-###ACUERDOS
+### ACUERDOS
 - Asistir puntualmente a las sesiones de trabajo acordadas para el equipo.
 - Comunicación activa con los miembros del equipo para atender posibles incidencias con tiempo, no esperar hasta el final para expresar bloqueantes.
 - Antes de la primera sesión semanal de trabajo, cada integrante del equipo debe revisar el material de la semana para que la sesión sea más fluida y al punto.
