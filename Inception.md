@@ -29,6 +29,15 @@
 | [HU09](HU09) | Comentar un álbum | Como coleccionista quiero agregar comentarios a un álbum para compartir mi opinión sobre él. | Oscar Gomez |
 ## Tablero Kanban
 
+Se generó un tablero Kanban en la sección **Projects** de la Wiki del repositorio, con el objetivo de gestionar y hacer seguimiento al desarrollo del proyecto. En este tablero se definieron los **tres sprints del proyecto** junto con sus respectivos **milestones**, permitiendo organizar las actividades y visualizar el avance del equipo.
+
+El tablero puede consultarse en el siguiente enlace:  
+https://github.com/users/OscarGomez-MISO/projects/2
+
+Adicionalmente, se realizó la **generación de tareas a partir de cada Historia de Usuario (HU)**. Estas tareas fueron **asignadas a los diferentes integrantes del equipo**, permitiendo distribuir las responsabilidades de desarrollo, diseño y soporte dentro del proyecto.
+
+Para el **Sprint 1**, se realizó la distribución inicial de las tareas entre los miembros del equipo. Para los **siguientes sprints**, la asignación y planificación de tareas se realizará **al finalizar cada sprint**, durante la respectiva sesión de planificación, con el fin de ajustar el trabajo según el avance del proyecto y los resultados obtenidos en el sprint anterior.
+
 
 ## Organización del equipo
 
