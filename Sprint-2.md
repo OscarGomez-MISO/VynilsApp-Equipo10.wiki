@@ -8,11 +8,11 @@ Descripción del objetivo principal del sprint.
 
 ## Historias de Usuario Seleccionadas
 
-| ID | Historia | Descripción | Responsable | Estado |
-|----|---------|-------------|-------------|--------|
-| HU-01 | | | | |
-| HU-02 | | | | |
-
+| ID | Historia de Usuario | Descripción | Autor |
+|----|---------------------|-------------|-------|
+| [HU03](HU03) | Visualizar listado de artistas | Como usuario quiero ver el listado de artistas disponibles en la aplicación para poder explorarlos. | Juan Cuevas |
+| [HU04](HU04) | Visualizar detalle de artista | Como usuario quiero ver el detalle de un artista para conocer su información y los álbumes asociados. | Juan Cuevas |
+| [HU05](HU05) | Visualizar listado de coleccionistas | Como usuario quiero ver el listado de coleccionistas registrados en la aplicación. | Fabio Guaidia |
 ---
 
 ## Arquitectura
