@@ -8,10 +8,10 @@
 
 ## Historias de Usuario Seleccionadas
 
-| ID | Historia | Descripción | Responsable | Estado |
-|----|---------|-------------|-------------|--------|
-| HU-01 | | | | |
-| HU-02 | | | | |
+| ID | Historia de Usuario | Descripción | Autor |
+|----|---------------------|-------------|-------|
+| [HU01](HU01) | Visualizar listado de álbumes | Como usuario quiero ver el listado de álbumes disponibles para conocer la información de los álbumes registrados en la aplicación. | Jose Pardo |
+| [HU02](HU02) | Visualizar detalle de álbum | Como usuario quiero ver el detalle de un álbum para conocer información específica como artista, género, fecha de lanzamiento y descripción. | Jose Pardo |
 
 ---
 
