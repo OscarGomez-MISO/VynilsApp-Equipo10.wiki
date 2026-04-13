@@ -1,4 +1,4 @@
-# Sprint X
+# Sprint 1
 
 ## Objetivo del Sprint
 
