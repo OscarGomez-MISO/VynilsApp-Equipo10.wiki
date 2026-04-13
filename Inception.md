@@ -29,15 +29,18 @@
 | [HU09](HU09) | Comentar un álbum | Como coleccionista quiero agregar comentarios a un álbum para compartir mi opinión sobre él. | Oscar Gomez |
 ## Tablero Kanban
 
-Se generó un tablero Kanban en la sección **Projects** de la Wiki del repositorio, con el objetivo de gestionar y hacer seguimiento al desarrollo del proyecto. En este tablero se definieron los **tres sprints del proyecto** junto con sus respectivos **milestones**, permitiendo organizar las actividades y visualizar el avance del equipo.
+Se generó un tablero Kanban en la sección Projects de la Wiki del repositorio, con el objetivo de gestionar y hacer seguimiento al desarrollo del proyecto. En este tablero se definieron los tres sprints del proyecto junto con sus respectivos milestones, permitiendo organizar las actividades y visualizar el avance del equipo.
 
 El tablero puede consultarse en el siguiente enlace:  
 https://github.com/users/OscarGomez-MISO/projects/2
 
-Adicionalmente, se realizó la **generación de tareas a partir de cada Historia de Usuario (HU)**. Estas tareas fueron **asignadas a los diferentes integrantes del equipo**, permitiendo distribuir las responsabilidades de desarrollo, diseño y soporte dentro del proyecto.
+Adicionalmente, se realizó la generación de tareas a partir de cada Historia de Usuario (HU). Estas tareas fueron asignadas a los diferentes integrantes del equipo, permitiendo distribuir las responsabilidades de desarrollo, diseño y soporte dentro del proyecto.
 
-Para el **Sprint 1**, se realizó la distribución inicial de las tareas entre los miembros del equipo. Para los **siguientes sprints**, la asignación y planificación de tareas se realizará **al finalizar cada sprint**, durante la respectiva sesión de planificación, con el fin de ajustar el trabajo según el avance del proyecto y los resultados obtenidos en el sprint anterior.
+Para el Sprint 1, se realizó la distribución inicial de las tareas entre los miembros del equipo. Para los **siguientes sprints**, la asignación y planificación de tareas se realizará al finalizar cada sprint, durante la respectiva sesión de planificación, con el fin de ajustar el trabajo según el avance del proyecto y los resultados obtenidos en el sprint anterior.
+<img width="1511" height="822" alt="Screenshot 2026-04-12 at 11 39 31 PM" src="https://github.com/user-attachments/assets/1477a0a3-bcfa-4a26-9ce8-36112ea0e593" />
 
+<img width="1512" height="835" alt="Screenshot 2026-04-12 at 11 39 48 PM" src="https://github.com/user-attachments/assets/90bd2f1d-dc99-4737-805b-1de1c56e09ad" />
+<img width="1512" height="829" alt="Screenshot 2026-04-12 at 11 39 58 PM" src="https://github.com/user-attachments/assets/8eb9c8e8-5957-4559-a1b0-4fb28dfc9c76" />
 
 ## Organización del equipo
 
