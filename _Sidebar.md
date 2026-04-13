@@ -1,5 +1,5 @@
 - [Franjas Reunion Equipo](./Franjas)
-- [Inception Semana 1](./Inception)
+- [Inception Semana 1 y 2](./Inception)
   - [Equipo de trabajo](./Inception#equipo-de-trabajo)
   - [Diseño y construcción UI UX.](./Inception#Diseño-y-construcción-UI-UX)
   - [Historias de Usuario Seleccionadas](./Inception#historias-de-usuario-seleccionadas)
