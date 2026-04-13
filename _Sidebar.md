@@ -7,7 +7,6 @@
     - [Franja de reunión semanal](./Inception#franja-de-reunion-semanal)
     - [Sesiones adicionales de trabajo](./Inception#sesiones-adicionales-de-trabajo)
     - [Reglas de trabajo del equipo](./Inception#reglas-de-trabajo-del-equipo)
-- [Inception Semana 2](./Inception-Semana2)
 - [Sprint 1](./Sprint-1)
   - [Historias de Usuario](./Sprint-1#historias-de-usuario)
   - [Arquitectura](./Sprint-1#arquitectura)
