@@ -7,6 +7,11 @@
 | Fabio Andres Guaidia Ruiz | f.guaidia@uniandes.edu.co | UX/UI Designer |
 | Juan David Cuevas Perdomo | jd.cuevas2@uniandes.edu.co | Backend Developer |
 
+
+## Diseño y construcción UI UX.
+
+[Prototipo de la solución - Figma](https://www.figma.com/design/Zsr9Nio1ZyXlhd3qm7eI7E/Vinilos?node-id=10-899&t=9owWtjMYVPIHxsUh-1)
+
 ## Historias de Usuario Seleccionadas
 
 [Prototipo de la solución - Figma](https://www.figma.com/design/Zsr9Nio1ZyXlhd3qm7eI7E/Vinilos?node-id=10-899&t=9owWtjMYVPIHxsUh-1)
