@@ -27,6 +27,8 @@
 | [HU06](HU06) | Visualizar detalle de coleccionista | Como usuario quiero ver el detalle de un coleccionista para conocer su información y su colección de álbumes. | Fabio Guaidia |
 | [HU07](HU07) | Crear un álbum | Como coleccionista quiero crear un nuevo álbum para registrar información de nuevos álbumes en la aplicación. | Oscar Gomez |
 | [HU09](HU09) | Comentar un álbum | Como coleccionista quiero agregar comentarios a un álbum para compartir mi opinión sobre él. | Oscar Gomez |
+## Tablero Kanban
+
 
 ## Organización del equipo
 
