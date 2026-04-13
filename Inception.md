@@ -9,6 +9,9 @@
 
 ## Historias de Usuario Seleccionadas
 
+[Prototipo de la solución - Figma](https://www.figma.com/design/Zsr9Nio1ZyXlhd3qm7eI7E/Vinilos?node-id=10-899&t=9owWtjMYVPIHxsUh-1)
+
+
 | ID   | Historia de Usuario | Descripción | Autor |
 |------|---------------------|-------------|-------|
 | [HU01](HU01) | Visualizar listado de álbumes | Como usuario quiero ver el listado de álbumes disponibles para conocer la información de los álbumes registrados en la aplicación. | Jose Pardo |
