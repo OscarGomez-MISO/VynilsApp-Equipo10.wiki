@@ -19,13 +19,13 @@
 
 Descripción del diseño arquitectónico implementado en el sprint.
 
-- Diagrama de Componentes
-- Diagrama de Paquetes
-- Diagrama de Clases
+- Diagrama de Componentes - JOSE
+- Diagrama de Paquetes - OSCAR
+- Diagrama de Clases - JUAN
 
 ---
 
-## Estrategia de Pruebas
+## Estrategia de Pruebas - FABIO ESTRUCTURA DOC
 
 Descripción del enfoque de pruebas.
 
