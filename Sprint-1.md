@@ -19,9 +19,9 @@
 
 Descripción del diseño arquitectónico implementado en el sprint.
 
-- Componentes del sistema
-- Diagrama de arquitectura
-- Tecnologías utilizadas
+- Diagrama de Componentes
+- Diagrama de Paquetes
+- Diagrama de Clases
 
 ---
 
