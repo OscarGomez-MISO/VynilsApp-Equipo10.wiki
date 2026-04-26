@@ -501,6 +501,10 @@ Descripción del código desarrollado durante el presente ciclo:
     *   **Implementación del patrón Repository para artistas con transformación de datos** (nuevo).
     *   **Suite completa de pruebas E2E y unitarias para funcionalidades de artistas** (nuevo).
     *   Limpieza de conflictos de merge en archivos de configuración.
+## Resultados Test
+
+<img alt="resultados" src="https://github.com/user-attachments/assets/91aa6907-eee2-4742-b57d-f6bc39d58f78" />
+
 
 ## APK generado
 Información del APK generado al finalizar el sprint:
