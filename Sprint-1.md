@@ -19,7 +19,6 @@
 
 Descripción del diseño arquitectónico implementado en el sprint.
 
-- Diagrama de Componentes - JOSE
 ### Diagrama de Componentes
 ```mermaid
 graph TB
