@@ -150,8 +150,228 @@ graph TD
     DATA -.-> Models
 ```
 
-- Diagrama de Clases - JUAN
+### Diagrama de Clases
 
+
+```mermaid
+classDiagram
+    %% Domain Models
+    class Album {
+        +Int id
+        +String name
+        +String cover
+        +String releaseDate
+        +String description
+        +String genre
+        +String recordLabel
+        +List~Track~ tracks
+        +List~Performer~ performers
+        +List~Comment~ comments
+    }
+
+    class Track {
+        +Int id
+        +String name
+        +String duration
+    }
+
+    class Performer {
+        +Int id
+        +String name
+        +String image
+        +String description
+        +String birthDate
+    }
+
+    class Comment {
+        +Int id
+        +String description
+        +Int rating
+    }
+
+    class Artist {
+        +Int id
+        +String name
+        +String image
+        +String description
+        +String date
+        +List~Album~ albums
+        +ArtistType type
+    }
+
+    class Musician {
+        +Int id
+        +String name
+        +String image
+        +String description
+        +String birthDate
+        +List~Album~ albums
+    }
+
+    class Band {
+        +Int id
+        +String name
+        +String image
+        +String description
+        +String creationDate
+        +List~Album~ albums
+    }
+
+    class ArtistType {
+        <<enumeration>>
+        MUSICIAN
+        BAND
+    }
+
+    %% Data Layer - Repositories
+    class AlbumRepository {
+        -AlbumService service
+        +getAlbums() List~Album~
+        +getAlbumById(int) Album
+    }
+
+    class ArtistRepository {
+        -MusicianService musicianService
+        -BandService bandService
+        +getArtists() List~Artist~
+        +getArtistById(int, ArtistType) Artist
+    }
+
+    class MusicianRepository {
+        -MusicianService service
+        +getMusicians() List~Musician~
+        +getMusicianById(int) Musician
+    }
+
+    %% Data Layer - Services
+    class AlbumService {
+        <<interface>>
+        +getAlbums() List~Album~
+        +getAlbumById(int) Album
+    }
+
+    class MusicianService {
+        <<interface>>
+        +getMusicians() List~Musician~
+        +getMusicianById(int) Musician
+    }
+
+    class BandService {
+        <<interface>>
+        +getBands() List~Band~
+        +getBandById(int) Band
+    }
+
+    class RetrofitClient {
+        <<object>>
+        -Retrofit retrofit
+        +AlbumService albumService
+        +MusicianService musicianService
+        +BandService bandService
+    }
+
+    %% UI Layer - ViewModels
+    class AlbumsViewModel {
+        <<ViewModel>>
+        -AlbumRepository repository
+        -MutableStateFlow~AlbumsUiState~ _uiState
+        +StateFlow~AlbumsUiState~ uiState
+        +loadAlbums()
+        +onSearchQueryChange(String)
+    }
+
+    class AlbumsUiState {
+        +List~Album~ albums
+        +String searchQuery
+        +Boolean isLoading
+        +String error
+    }
+
+    class ArtistsViewModel {
+        <<ViewModel>>
+        -ArtistRepository repository
+        -MutableStateFlow~ArtistsUiState~ _uiState
+        +StateFlow~ArtistsUiState~ uiState
+        +loadArtists()
+        +onSearchQueryChange(String)
+    }
+
+    class ArtistsUiState {
+        +List~Artist~ artists
+        +String searchQuery
+        +Boolean isLoading
+        +String error
+    }
+
+    class AlbumDetailViewModel {
+        <<ViewModel>>
+        -AlbumRepository repository
+        -MutableStateFlow~AlbumDetailUiState~ _uiState
+        +StateFlow~AlbumDetailUiState~ uiState
+        +loadAlbum(int)
+    }
+
+    class AlbumDetailUiState {
+        +Album album
+        +Boolean isLoading
+        +String error
+    }
+
+    class ArtistDetailViewModel {
+        <<ViewModel>>
+        -ArtistRepository repository
+        -MutableStateFlow~ArtistDetailUiState~ _uiState
+        +StateFlow~ArtistDetailUiState~ uiState
+        +loadArtist(int, ArtistType)
+    }
+
+    class ArtistDetailUiState {
+        +Artist artist
+        +Boolean isLoading
+        +String error
+    }
+
+    %% Relationships - Domain
+    Album "1" *-- "*" Track : contiene
+    Album "1" *-- "*" Performer : tiene
+    Album "1" *-- "*" Comment : tiene
+    Artist "1" o-- "*" Album : asociado
+    Musician "1" o-- "*" Album : asociado
+    Band "1" o-- "*" Album : asociado
+    Artist --> ArtistType : usa
+
+    %% Relationships - Data Layer
+    AlbumRepository --> AlbumService : usa
+    ArtistRepository --> MusicianService : usa
+    ArtistRepository --> BandService : usa
+    MusicianRepository --> MusicianService : usa
+    
+    RetrofitClient ..> AlbumService : crea
+    RetrofitClient ..> MusicianService : crea
+    RetrofitClient ..> BandService : crea
+
+    AlbumService ..> Album : retorna
+    MusicianService ..> Musician : retorna
+    BandService ..> Band : retorna
+
+    %% Relationships - UI Layer
+    AlbumsViewModel --> AlbumRepository : usa
+    AlbumsViewModel --> AlbumsUiState : gestiona
+    
+    ArtistsViewModel --> ArtistRepository : usa
+    ArtistsViewModel --> ArtistsUiState : gestiona
+    
+    AlbumDetailViewModel --> AlbumRepository : usa
+    AlbumDetailViewModel --> AlbumDetailUiState : gestiona
+    
+    ArtistDetailViewModel --> ArtistRepository : usa
+    ArtistDetailViewModel --> ArtistDetailUiState : gestiona
+
+    AlbumsUiState --> Album : contiene
+    ArtistsUiState --> Artist : contiene
+    AlbumDetailUiState --> Album : contiene
+    ArtistDetailUiState --> Artist : contiene
+```
 ---
 
 # Estrategia de Pruebas
