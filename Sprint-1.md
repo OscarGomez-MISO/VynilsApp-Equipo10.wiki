@@ -20,7 +20,48 @@
 Descripción del diseño arquitectónico implementado en el sprint.
 
 - Diagrama de Componentes - JOSE
-- Diagrama de Paquetes - OSCAR
+### Diagrama de Paquetes
+
+```mermaid
+graph TD
+    subgraph APP [com.example.vynilsappequipo10]
+        MA[MainActivity]
+    end
+
+    subgraph UI [Capa de Interfaz - ui]
+        direction TB
+        W[WelcomeScreen]
+        MS[MainScreen]
+        AL[Albums]
+        AD[AlbumDetail]
+        AR[Artists]
+        CO[Collectors]
+    end
+
+    subgraph DOMAIN [Capa de Dominio - domain]
+        Models[Album, Track, Performer, Comment]
+    end
+
+    subgraph DATA [Capa de Datos - data]
+        Repo[AlbumRepository]
+        Serv[AlbumService]
+        Retro[RetrofitClient]
+    end
+
+    %% Relaciones
+    MA --> MS
+    MS --> AL
+    MS --> AR
+    MS --> CO
+    AL --> AD
+    
+    UI -.-> Models
+    UI -.-> Repo
+    Repo --> Serv
+    Serv --> Retro
+    DATA -.-> Models
+```
+
 - Diagrama de Clases - JUAN
 
 ---
