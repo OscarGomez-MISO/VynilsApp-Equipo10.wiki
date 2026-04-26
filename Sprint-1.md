@@ -20,6 +20,95 @@
 Descripción del diseño arquitectónico implementado en el sprint.
 
 - Diagrama de Componentes - JOSE
+### Diagrama de Componentes
+```mermaid
+graph TB
+    classDef viewClass    fill:#1E3A5F,stroke:#4A90D9,color:#fff,font-weight:bold
+    classDef vmClass      fill:#3B1060,stroke:#9B59B6,color:#fff,font-weight:bold
+    classDef domainClass  fill:#14532D,stroke:#22C55E,color:#fff
+    classDef repoClass    fill:#0C2340,stroke:#3B82F6,color:#fff
+    classDef remoteClass  fill:#431407,stroke:#F97316,color:#fff
+    classDef backendClass fill:#1C1917,stroke:#78716C,color:#fff
+
+    subgraph VIEW["①  VIEW  —  Pantallas Jetpack Compose"]
+        direction LR
+        WS["Bienvenida"]
+        MS["Navegación principal"]
+        AlbS["Lista de Álbumes"]
+        AlbDS["Detalle de Álbum"]
+        ArtS["Lista de Artistas"]
+        ArtDS["Detalle de Artista"]
+        ColS["Coleccionistas"]
+    end
+
+    subgraph VIEWMODEL["②  VIEWMODEL  —  Estado y lógica de pantalla"]
+        direction LR
+        AlbVM["Álbumes ViewModel"]
+        AlbDVM["Detalle Álbum ViewModel"]
+        ArtVM["Artistas ViewModel"]
+        ArtDVM["Detalle Artista ViewModel"]
+    end
+
+    subgraph MODEL["③  MODEL  —  Datos y reglas de negocio"]
+        direction TB
+        subgraph DOMAIN["Modelos de dominio"]
+            direction LR
+            AlbM["Álbum · Canción · Comentario"]
+            ArtM["Artista · Músico · Banda"]
+        end
+        subgraph REPO["Repositorios"]
+            direction LR
+            AlbRepo["Repositorio de Álbumes"]
+            ArtRepo["Repositorio de Artistas"]
+        end
+        subgraph REMOTE["Servicios REST"]
+            direction LR
+            Svcs["Álbumes · Músicos · Bandas"]
+            RC["Cliente HTTP"]
+        end
+    end
+
+    subgraph BACKEND["☁️  API REST  —  Heroku"]
+        API["Servidor de datos"]
+    end
+
+    WS  -->|"navega"| MS
+    MS  -->|"tab"| AlbS
+    MS  -->|"tab"| ArtS
+    MS  -->|"tab"| ColS
+    MS  -->|"abre"| AlbDS
+    MS  -->|"abre"| ArtDS
+
+    AlbS  -.->|"evento usuario"| AlbVM
+    AlbDS -.->|"evento usuario"| AlbDVM
+    ArtS  -.->|"evento usuario"| ArtVM
+    ArtDS -.->|"evento usuario"| ArtDVM
+
+    AlbVM  ==>|"estado reactivo"| AlbS
+    AlbDVM ==>|"estado reactivo"| AlbDS
+    ArtVM  ==>|"estado reactivo"| ArtS
+    ArtDVM ==>|"estado reactivo"| ArtDS
+
+    AlbVM  -->|"pide datos"| AlbRepo
+    AlbDVM -->|"pide datos"| AlbRepo
+    ArtVM  -->|"pide datos"| ArtRepo
+    ArtDVM -->|"pide datos"| ArtRepo
+
+    AlbRepo -.->|"usa"| AlbM
+    ArtRepo -.->|"usa"| ArtM
+    AlbRepo --> Svcs
+    ArtRepo --> Svcs
+    Svcs    --> RC
+    RC      -->|"HTTP / JSON"| API
+
+    class WS,MS,AlbS,AlbDS,ArtS,ArtDS,ColS viewClass
+    class AlbVM,AlbDVM,ArtVM,ArtDVM vmClass
+    class AlbM,ArtM domainClass
+    class AlbRepo,ArtRepo repoClass
+    class RC,Svcs remoteClass
+    class API backendClass
+```
+
 ### Diagrama de Paquetes
 
 ```mermaid
