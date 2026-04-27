@@ -377,6 +377,8 @@ classDiagram
 ---
 
 # Estrategia de Pruebas
+[Link Estrategía de Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/oj_gomezo1_uniandes_edu_co/IQBpwSMBhg5PT5EPEQRfwiCVAf50wbo189QegxDfNlslCTo?e=ZGgZL9)
+
 
 ## Descripción del Enfoque de Pruebas
 Nuestro enfoque de pruebas para el proyecto **Vinilos - Equipo 10** se basa en una estrategia de validación continua que combina pruebas instrumentadas de extremo a extremo (E2E) y pruebas de integración. El objetivo principal es asegurar que los flujos de consulta de álbumes y la gestión de roles (Coleccionista vs. Visitante) funcionen correctamente sobre la infraestructura de la API real en Heroku, manteniendo la compatibilidad con dispositivos desde Android 5.0 (API 21).
