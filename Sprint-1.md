@@ -547,3 +547,6 @@ Información del APK generado al finalizar el sprint:
 *   **Identificados**: 3
 *   **Resueltos**: 3 (100%)
 *   **Pendientes**: 0
+
+## Retrospetiva
+[Link video retrospectiva](https://uniandes-my.sharepoint.com/:v:/g/personal/oj_gomezo1_uniandes_edu_co/IQD6Adtk_ko6Qp7DUXEjLsioAX6ksOv1SRU80qU5coE0UsQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=tYl6SC)
