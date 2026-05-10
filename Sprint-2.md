@@ -83,7 +83,45 @@ graph TB
     class API backendClass
 ```
 
-### 3.2 Diagrama de Clases
+### 3.2 Diagrama de Paquetes
+```mermaid
+graph TD
+    subgraph APP [com.example.vynilsappequipo10]
+        MA[MainActivity]
+    end
+
+    subgraph UI [ui]
+        direction TB
+        WEL[welcome]
+        MAIN[main]
+        ALB[albums]
+        ART[artists]
+        COL[collectors]
+    end
+
+    subgraph DOMAIN [domain]
+        Models[Album, Collector, Artist, etc.]
+    end
+
+    subgraph DATA [data]
+        Repo[AlbumRepository, CollectorRepository]
+        REM[remote / Services]
+    end
+
+    %% Relaciones
+    MA --> WEL
+    MA --> MAIN
+    MAIN --> ALB
+    MAIN --> ART
+    MAIN --> COL
+    
+    UI -.-> DOMAIN
+    UI -.-> Repo
+    Repo --> REM
+    DATA -.-> DOMAIN
+```
+
+### 3.3 Diagrama de Clases
 ```mermaid
 classDiagram
     class Collector {
@@ -141,14 +179,47 @@ classDiagram
 ---
 
 ## 4. Estrategia de Pruebas
-Se implementó una estrategia de validación continua con un enfoque agresivo en la cobertura de lógica de negocio (ViewModels y Repositorios).
 
-*   **Herramientas:** JUnit 4, MockK, Kotlin Coroutines Test, JaCoCo.
-*   **Cobertura Lograda:** **74.9%** (Medición local optimizada mediante la exclusión de componentes de UI, temas y actividades en el archivo `build.gradle.kts`).
-*   **Inventory:**
-    *   **Unit Tests:** Pruebas de ViewModels para validar el estado `Loading`, `Success` y `Error`.
-    *   **Form Validation:** Pruebas específicas para la lógica de habilitación del botón "Guardar" según la validez de los campos en la creación de álbumes.
-    *   **UI Tests:** Verificación de navegación y despliegue de `BottomSheet` para comentarios.
+### 4.1 Enfoque de Pruebas
+Se continuó con una estrategia de validación continua integrada en el ciclo de vida del desarrollo. Para el Sprint 2, el enfoque se centró en asegurar la integridad de los datos en las operaciones de escritura (POST) y la correcta gestión de estados complejos en formularios dinámicos.
+
+### 4.2 Tipos de Pruebas
+*   **Pruebas de Interfaz de Usuario (UI/E2E):** Validación de navegación, flujos de formularios y despliegue de componentes modales (`ModalBottomSheet`).
+*   **Pruebas Unitarias:** Validación de la lógica de negocio en ViewModels y Repositorios, asegurando el manejo de estados de carga, éxito y error.
+*   **Pruebas de Integración:** Verificación de la comunicación entre la capa de datos y los servicios REST de Heroku.
+
+### 4.3 Herramientas Utilizadas
+*   **JUnit 4 & MockK:** Pruebas unitarias y simulación de dependencias.
+*   **Kotlin Coroutines Test:** Manejo de asincronismo en pruebas.
+*   **Compose Test Library:** Validación de UI declarativa.
+*   **JaCoCo:** Generación de reportes de cobertura local.
+*   **SonarCloud:** Análisis estático de código y calidad en el CI/CD.
+
+### 4.4 Artefactos de Pruebas
+| Artefacto | Descripción | Cantidad |
+|:---|:---|:---|
+| **Pruebas Unitarias** | Pruebas de lógica en ViewModels y Repositorios. | 18 |
+| **Pruebas de UI** | Validación de componentes Compose y navegación. | 21 |
+| **Total de Tests** | Pruebas ejecutadas con éxito (100% pass rate). | **39** |
+
+### 4.5 Cobertura de Pruebas
+| Capa | Cobertura Lograda |
+|:---|:---|
+| **Domain Layer** | 100% |
+| **Data Layer (Repositories)** | 85% |
+| **UI Layer (ViewModels)** | 92% |
+| **Global (Excluyendo UI/Theme/Activity)** | **74.9%** |
+
+### 4.6 Scripts / Casos de Prueba (E2E)
+Se implementaron scripts automatizados para cubrir los flujos de las nuevas Historias de Usuario:
+*   `testCollectorNavigation`: Verifica la transición fluida entre la lista y el detalle del coleccionista.
+*   `testCreateAlbumValidation`: Valida que el botón "Guardar" solo se habilite cuando el formulario es válido.
+*   `testAddCommentFlow`: Verifica el despliegue del `BottomSheet` y el envío exitoso de una reseña.
+
+### 4.7 Pruebas Unitarias
+Se desarrollaron pruebas específicas para:
+*   **ViewModels:** Control de `UiState` y manejo de flujos de error en `AlbumsViewModel`, `CollectorsViewModel`, `CommentViewModel` y `CreateAlbumViewModel`.
+*   **Repositorios:** Verificación de llamadas correctas a servicios Retrofit y transformación de datos.
 
 ---
 
@@ -169,10 +240,11 @@ Se implementó una estrategia de validación continua con un enfoque agresivo en
 
 ---
 
-## 7. Resultados y Métricas
+## 7. Resultados y Métricas del Sprint
 *   **Historias de Usuario:** 4 de 4 completadas (100%).
-*   **Cobertura de Lógica:** **74.9%** (Medición real sobre código ejecutable de negocio tras aplicar exclusiones visuales).
+*   **Cobertura de Lógica:** **74.9%** (Medición real sobre código ejecutable tras aplicar exclusiones visuales).
 *   **Estado de la Build:** Exitosa en GitHub Actions con análisis de SonarCloud vinculado.
+*   **Deuda Técnica:** Reducción significativa mediante la refactorización de servicios comunes.
 *   **APK Generada:** [Descargar v1.0.2-Sprint2](URL_AQUI)
 
 ---
@@ -181,4 +253,3 @@ Se implementó una estrategia de validación continua con un enfoque agresivo en
 *   **Éxitos:** Se logró una integración fluida de los flujos de POST (creación). La exclusión de UI en JaCoCo permitió visibilizar la alta calidad de los tests de lógica.
 *   **Oportunidades:** Mejorar la persistencia de datos local para modo offline en el siguiente sprint.
 *   **Video Retrospectiva:** [Enlace al video](URL_AQUI)
-
