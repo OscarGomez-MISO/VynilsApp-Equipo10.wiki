@@ -269,7 +269,7 @@ Información del APK generado al finalizar el sprint:
 
 ## 11. Calidad en código - SonarQube
 
-Parte de la estrategia de mejora de código, el proyecto VynilsApp se ha integrado con SonarCloud para este Sprint 3. SonarQube es una poderosa herramienta que nos permite realizar análisis estático del código fuente para detectar bugs, vulnerabilidades de seguridad, code smells y deuda técnica, además de medir la cobertura de pruebas unitarias. Esto facilita mantener altos estándares de calidad, identificar problemas tempranamente y asegurar que el código sea mantenible, seguro y confiable a lo largo del tiempo.
+Parte de la estrategia de mejora de código, el proyecto VynilsApp se ha integrado con SonarCloud para este Sprint 2. SonarQube es una poderosa herramienta que nos permite realizar análisis estático del código fuente para detectar bugs, vulnerabilidades de seguridad, code smells y deuda técnica, además de medir la cobertura de pruebas unitarias. Esto facilita mantener altos estándares de calidad, identificar problemas tempranamente y asegurar que el código sea mantenible, seguro y confiable a lo largo del tiempo.
 
 
 ### 1. **Detección Automática de Issues**
@@ -303,9 +303,16 @@ El análisis se ejecuta automáticamente en cada push a `main`, asegurando que:
 
 ### Resultados
 
-<img width="1907" height="990" alt="imagen" src="https://github.com/user-attachments/assets/4abb3550-6c59-4d8b-a890-2526e2c5f519" />
+#### Resumen nuevo código:
 
-<img width="1907" height="443" alt="imagen" src="https://github.com/user-attachments/assets/8ce0ffab-fc69-4ae7-9dd9-2732b676c9d9" />
+<img width="1156" height="725" alt="imagen" src="https://github.com/user-attachments/assets/2261a699-6d8f-4a37-8621-906bc78aae3c" />
+
+#### Resumen código en general:
+
+<img width="1156" height="684" alt="imagen" src="https://github.com/user-attachments/assets/2192a6df-1cc5-46e5-9bcc-052a810ab355" />
+
+<img width="1156" height="439" alt="imagen" src="https://github.com/user-attachments/assets/95dc5bda-4ec1-4e3e-826f-2196c74669e6" />
+
 
 Mas información: https://sonarcloud.io/project/overview?id=OscarGomez-MISO_VynilsApp-Equipo10
 
