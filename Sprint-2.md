@@ -242,7 +242,7 @@ Se desarrollaron pruebas específicas para:
 
 ## 7. Resultados Test
 
-<img width="1228" height="480" alt="image" src="https://github.com/user-attachments/assets/5d2fba07-3822-4eec-9157-087efbdc578b" />
+<img alt="image" src="https://github.com/user-attachments/assets/5d2fba07-3822-4eec-9157-087efbdc578b" />
 
 ---
 
@@ -305,13 +305,13 @@ El análisis se ejecuta automáticamente en cada push a `main`, asegurando que:
 
 #### Resumen nuevo código:
 
-<img width="1156" height="725" alt="imagen" src="https://github.com/user-attachments/assets/2261a699-6d8f-4a37-8621-906bc78aae3c" />
+<img alt="imagen" src="https://github.com/user-attachments/assets/2261a699-6d8f-4a37-8621-906bc78aae3c" />
 
 #### Resumen código en general:
 
-<img width="1156" height="684" alt="imagen" src="https://github.com/user-attachments/assets/2192a6df-1cc5-46e5-9bcc-052a810ab355" />
+<img alt="imagen" src="https://github.com/user-attachments/assets/2192a6df-1cc5-46e5-9bcc-052a810ab355" />
 
-<img width="1156" height="439" alt="imagen" src="https://github.com/user-attachments/assets/95dc5bda-4ec1-4e3e-826f-2196c74669e6" />
+<img alt="imagen" src="https://github.com/user-attachments/assets/95dc5bda-4ec1-4e3e-826f-2196c74669e6" />
 
 
 Mas información: https://sonarcloud.io/project/overview?id=OscarGomez-MISO_VynilsApp-Equipo10
@@ -378,7 +378,7 @@ La velocidad se calculó tomando como referencia la HU01, cuya estimación detal
 ### Gráfica de Burndown — Sprint 1
 
 El siguiente burndown chart muestra el avance del equipo durante el Sprint 1 (13 al 26 de abril de 2025). El comportamiento refleja un patrón de trabajo concentrado hacia el final de cada semana (jueves a domingo), lo cual es consistente con la dinámica del equipo durante este sprint.
-<img width="1785" height="883" alt="burndown_sprint1" src="https://github.com/user-attachments/assets/552cad01-6a6f-4d62-a422-435764a41f20" />
+<img alt="burndown_sprint1" src="https://github.com/user-attachments/assets/552cad01-6a6f-4d62-a422-435764a41f20" />
 
 - **Semana 1 (13–20 abr):** el equipo completó aproximadamente el 40% del sprint (10.4 story points), con el avance más significativo entre el jueves 17 y el domingo 20 de abril.
 - **Semana 2 (21–26 abr):** se completó el 60% restante (15.6 story points), con el mayor esfuerzo concentrado entre el jueves 24 y el sábado 26 de abril, cerrando el sprint con 0 puntos pendientes.
