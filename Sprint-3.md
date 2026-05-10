@@ -115,7 +115,7 @@ El análisis se ejecuta automáticamente en cada push a `main`, asegurando que:
 - Se mantengan los estándares establecidos
 - El equipo tenga visibilidad inmediata de problemas
 
-Dando como resultado para esta entrega:
+### Resultados
 
 <img width="1907" height="990" alt="imagen" src="https://github.com/user-attachments/assets/4abb3550-6c59-4d8b-a890-2526e2c5f519" />
 
