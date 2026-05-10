@@ -246,16 +246,23 @@ Se desarrollaron pruebas específicas para:
 
 ---
 
-## 7. Resultados y Métricas del Sprint
+## 8. APK generado
+Información del APK generado al finalizar el sprint:
+
+*   **Nombre del archivo**: `vynils-app-v1.0.2.apk`
+*   **Ubicación**: Carpeta `/release` en la raíz del repositorio.
+*   **Características**: Versión Debug, compilada con SDK 35, compatible desde SDK 21.
+*   **Instrucciones**: El archivo está listo para ser descargado e instalado en cualquier dispositivo Android para validación de las historias de usuario mencionadas.
+
+---
+
+## 9. Resultados y Métricas del Sprint
 *   **Historias de Usuario:** 4 de 4 completadas (100%).
 *   **Cobertura de Lógica:** **74.9%** (Medición real sobre código ejecutable tras aplicar exclusiones visuales).
 *   **Estado de la Build:** Exitosa en GitHub Actions con análisis de SonarCloud vinculado.
 *   **Deuda Técnica:** Reducción significativa mediante la refactorización de servicios comunes.
-*   **APK Generada:** [Descargar v1.0.2-Sprint2](URL_AQUI)
 
 ---
 
-## 8. Retrospectiva
-*   **Éxitos:** Se logró una integración fluida de los flujos de POST (creación). La exclusión de UI en JaCoCo permitió visibilizar la alta calidad de los tests de lógica.
-*   **Oportunidades:** Mejorar la persistencia de datos local para modo offline en el siguiente sprint.
-*   **Video Retrospectiva:** [Enlace al video](URL_AQUI)
+## 10. Retrospectiva Sprint 1
+*   **Resultado Retrospectiva:** [Enlace al resultado](URL_AQUI)
