@@ -240,6 +240,12 @@ Se desarrollaron pruebas específicas para:
 
 ---
 
+## 7. Resultados Test
+
+<img width="1228" height="480" alt="image" src="https://github.com/user-attachments/assets/5d2fba07-3822-4eec-9157-087efbdc578b" />
+
+---
+
 ## 7. Resultados y Métricas del Sprint
 *   **Historias de Usuario:** 4 de 4 completadas (100%).
 *   **Cobertura de Lógica:** **74.9%** (Medición real sobre código ejecutable tras aplicar exclusiones visuales).
