@@ -81,7 +81,7 @@ Descripción del código desarrollado en el sprint.
 
 ---
 
-## Calidad en código - SonarQube
+## Calidad en código
 
 Parte de la estrategia de mejora de código, el proyecto VynilsApp se ha integrado con SonarCloud para este Sprint 3. SonarQube es una poderosa herramienta que nos permite realizar análisis estático del código fuente para detectar bugs, vulnerabilidades de seguridad, code smells y deuda técnica, además de medir la cobertura de pruebas unitarias. Esto facilita mantener altos estándares de calidad, identificar problemas tempranamente y asegurar que el código sea mantenible, seguro y confiable a lo largo del tiempo.
 
