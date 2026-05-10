@@ -1,4 +1,4 @@
-# Sprint 2: Interacción de Comunidad y Gestión de Contenido
+# Sprint 2
 
 ## 1. Objetivo del Sprint
 Expandir la funcionalidad de la aplicación permitiendo a los usuarios interactuar con la comunidad de coleccionistas y contribuir activamente al catálogo mediante la creación de nuevos álbumes y el registro de comentarios en el detalle de los mismos.
