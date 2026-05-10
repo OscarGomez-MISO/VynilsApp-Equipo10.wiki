@@ -266,3 +266,67 @@ Información del APK generado al finalizar el sprint:
 
 ## 10. Retrospectiva Sprint 1
 *   **Resultado Retrospectiva:** [Enlace al resultado](URL_AQUI)
+
+## 12. Calculo Velocidad Iteracion 1 y Burndown chart
+
+### Historias de Usuario Seleccionadas
+
+| ID | Historia de Usuario | Descripción | Autor | Story Points |
+|----|---------------------|-------------|-------|:------------:|
+| [HU01](HU01) | Visualizar listado de álbumes | Como usuario quiero ver el listado de álbumes disponibles para conocer la información de los álbumes registrados en la aplicación. | Jose Pardo | 5 |
+| [HU02](HU02) | Visualizar detalle de álbum | Como usuario quiero ver el detalle de un álbum para conocer información específica como artista, género, fecha de lanzamiento y descripción. | Jose Pardo | 8 |
+| [HU03](HU03) | Visualizar listado de artistas | Como usuario quiero ver el listado de artistas disponibles para conocer los músicos y bandas registrados en la aplicación. | Equipo 10 | 5 |
+| [HU04](HU04) | Visualizar detalle de artista | Como usuario quiero ver el detalle de un artista para conocer su información biográfica, tipo (músico/banda) y álbumes asociados. | Equipo 10 | 8 |
+
+**Total: 26 story points — 52 horas de desarrollo**
+
+Para este sprint el equipo comprometió 4 historias de usuario con un total de **26 puntos de historia**, lo que equivale a **52 horas de desarrollo efectivo** (a razón de 2 horas por punto de historia). Esto sobre una capacidad total del sprint de **64 horas** distribuidas entre los 4 integrantes del equipo durante 2 semanas (8 horas semanales por persona). Las 12 horas restantes se destinaron a ceremonias Scrum: Sprint Planning, Retrospectiva y Code Review con merges.
+
+---
+
+### Velocidad del Equipo
+
+| Parámetro | Valor |
+|-----------|-------|
+| Número de desarrolladores | 4 |
+| Horas por semana por persona | 8h |
+| Duración del sprint | 2 semanas |
+| Capacidad total del sprint | 64h |
+| Tareas transversales | 12h |
+| Horas disponibles para desarrollo | 52h |
+| Historia de usuario de referencia | HU01 — Visualizar listado de álbumes |
+| Estimación HU de referencia | 600 min (10h) — 5 story points |
+| **Velocidad del Sprint 1** | **26 story points** |
+
+La velocidad se calculó tomando como referencia la HU01, cuya estimación detallada de actividades suma **600 minutos (10 horas)** para **5 puntos de historia**, estableciendo un ratio de **2 horas por punto**. Con 3.120 minutos disponibles para desarrollo (descontando las tareas transversales), el equipo puede completar **26 puntos de historia por sprint**.
+
+---
+
+### Estimación de la Historia de Usuario de Referencia
+
+**HU01 — Visualizar listado de álbumes** | 5 story points | 600 min (10h)
+
+| # | Actividad | Minutos |
+|---|-----------|:-------:|
+| 1 | Exploración del código fuente y arquitectura existente | 20 |
+| 2 | Diseño de la solución y modelo de componentes | 30 |
+| 3 | Implementación del modelo de datos y capa de acceso a la API | 60 |
+| 4 | Implementación de la capa de repositorio de datos | 50 |
+| 5 | Implementación de la lógica de presentación (ViewModel) | 60 |
+| 6 | Creación de la interfaz de usuario del listado | 100 |
+| 7 | Configuración de navegación hacia el listado | 30 |
+| 8 | Pruebas unitarias de lógica y acceso a datos | 100 |
+| 9 | Integración y merge en repositorio | 40 |
+| 10 | Despliegue y verificación en dispositivo de pruebas | 30 |
+| 11 | Code review con par del equipo | 80 |
+| **Total** | | **600 min** |
+
+---
+
+### Gráfica de Burndown — Sprint 1
+
+El siguiente burndown chart muestra el avance del equipo durante el Sprint 1 (13 al 26 de abril de 2025). El comportamiento refleja un patrón de trabajo concentrado hacia el final de cada semana (jueves a domingo), lo cual es consistente con la dinámica del equipo durante este sprint.
+<img width="1785" height="883" alt="burndown_sprint1" src="https://github.com/user-attachments/assets/552cad01-6a6f-4d62-a422-435764a41f20" />
+
+- **Semana 1 (13–20 abr):** el equipo completó aproximadamente el 40% del sprint (10.4 story points), con el avance más significativo entre el jueves 17 y el domingo 20 de abril.
+- **Semana 2 (21–26 abr):** se completó el 60% restante (15.6 story points), con el mayor esfuerzo concentrado entre el jueves 24 y el sábado 26 de abril, cerrando el sprint con 0 puntos pendientes.
