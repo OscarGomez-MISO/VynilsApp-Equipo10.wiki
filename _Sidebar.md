@@ -31,5 +31,6 @@
   - [Estrategia de Pruebas](./Sprint-3#estrategia-de-pruebas)
   - [Artefactos de Prueba](./Sprint-3#artefactos-de-prueba)
   - [Código Implementado](./Sprint-3#codigo-implementado)
+  - [Calidad en código](./Sprint-3#calidad-en-codigo)
   - [APK Generado](./Sprint-3#apk-generado)
   - [Retrospectiva](./Sprint-3#retrospectiva)
