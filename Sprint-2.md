@@ -9,7 +9,7 @@ Expandir la funcionalidad de la aplicación permitiendo a los usuarios interactu
 | ID | Título | Descripción | Criterios de Aceptación (Resumen) |
 |:---|:---|:---|:---|
 | [HU05](HU05)| Visualizar listado de coleccionistas | Ver listado de coleccionistas registrados. | Lista scrollable, muestra nombres, navegación al detalle (HU06). |
-| [HU06](HU06) Visualizar detalle de coleccionista | Ver perfil y colección de un coleccionista. | Biografía, estadísticas y grid de álbumes con navegación al detalle. |
+| [HU06](HU06) |Visualizar detalle de coleccionista | Ver perfil y colección de un coleccionista. | Biografía, estadísticas y grid de álbumes con navegación al detalle. |
 | [HU07](HU07) | Crear un álbum | Formulario para registrar un álbum nuevo. | Validación de campos (Nombre, Artista, Género, URL), feedback de éxito. |
 | [HU09](HU09)| Comentar un álbum | Agregar reseñas y puntaje a álbumes. | Campo de 500 caracteres, calificación, validación de caracteres especiales. |
 
