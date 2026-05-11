@@ -384,3 +384,8 @@ El siguiente burndown chart muestra el avance del equipo durante el Sprint 1 (13
 
 - **Semana 1 (13–20 abr):** el equipo completó aproximadamente el 40% del sprint (10.4 story points), con el avance más significativo entre el jueves 17 y el domingo 20 de abril.
 - **Semana 2 (21–26 abr):** se completó el 60% restante (15.6 story points), con el mayor esfuerzo concentrado entre el jueves 24 y el sábado 26 de abril, cerrando el sprint con 0 puntos pendientes.
+
+
+## 13. Reuniones Semanales
+
+[Reunion Semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/oj_gomezo1_uniandes_edu_co/IQAU9I5aFYCYT5hSZRrIFwfpARdV33TIXdTjNa70VOV5zyE?e=E0eemd)
