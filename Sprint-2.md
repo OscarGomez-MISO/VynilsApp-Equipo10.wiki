@@ -268,7 +268,7 @@ Información del APK generado al finalizar el sprint:
 
 ## 10. Retrospectiva Sprint 1
 *   **Resultado Retrospectiva:** [Restrospectiva MIRO](https://miro.com/app/board/uXjVHfnsFdQ=/?share_link_id=582812628900)
-<img width="1980" height="1080" alt="Retrospectiva-Equipo10" src="https://github.com/user-attachments/assets/a3df32e0-a306-49ed-bf49-79c5003466d9" />
+<img alt="Retrospectiva-Equipo10" src="https://github.com/user-attachments/assets/a3df32e0-a306-49ed-bf49-79c5003466d9" />
 ---
 
 ## 11. Calidad en código - SonarQube
