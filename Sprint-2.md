@@ -269,7 +269,7 @@ Información del APK generado al finalizar el sprint:
 ## 10. Retrospectiva Sprint 1
 *   **Resultado Retrospectiva:** [Restrospectiva MIRO](https://miro.com/app/board/uXjVHfnsFdQ=/?share_link_id=582812628900)
 <img width="1980" height="1080" alt="Retrospectiva-Equipo10" src="https://github.com/user-attachments/assets/a3df32e0-a306-49ed-bf49-79c5003466d9" />
-
+---
 
 ## 11. Calidad en código - SonarQube
 
@@ -337,7 +337,6 @@ Mas información: https://sonarcloud.io/project/overview?id=OscarGomez-MISO_Vyni
 
 Para este sprint el equipo comprometió 4 historias de usuario con un total de **26 puntos de historia**, lo que equivale a **52 horas de desarrollo efectivo** (a razón de 2 horas por punto de historia). Esto sobre una capacidad total del sprint de **64 horas** distribuidas entre los 4 integrantes del equipo durante 2 semanas (8 horas semanales por persona). Las 12 horas restantes se destinaron a ceremonias Scrum: Sprint Planning, Retrospectiva y Code Review con merges.
 
----
 
 ### Velocidad del Equipo
 
@@ -356,8 +355,6 @@ Para este sprint el equipo comprometió 4 historias de usuario con un total de *
 Para mayor detalle de la estimacion de la velocidad revisar : [CalculoVelocidad-Sprint1](https://uniandes-my.sharepoint.com/:x:/g/personal/oj_gomezo1_uniandes_edu_co/IQDjD3SUHvqIS7AKhMbcf6HwAdwPvTF0lKhQDUO-KGXnjtA?e=TShVV3)
 
 La velocidad se calculó tomando como referencia la HU01, cuya estimación detallada de actividades suma **600 minutos (10 horas)** para **5 puntos de historia**, estableciendo un ratio de **2 horas por punto**. Con 3.120 minutos disponibles para desarrollo (descontando las tareas transversales), el equipo puede completar **26 puntos de historia por sprint**.
-
-
 
 
 ---
@@ -382,8 +379,6 @@ La velocidad se calculó tomando como referencia la HU01, cuya estimación detal
 | 11 | Code review con par del equipo | 80 |
 | **Total** | | **600 min** |
 
----
-
 ### Gráfica de Burndown — Sprint 1
 
 El siguiente burndown chart muestra el avance del equipo durante el Sprint 1 (13 al 26 de abril de 2025). El comportamiento refleja un patrón de trabajo concentrado hacia el final de cada semana (jueves a domingo), lo cual es consistente con la dinámica del equipo durante este sprint.
@@ -402,7 +397,7 @@ El equipo cumplió satisfactoriamente el 100% de los puntos comprometidos (26 st
 - **Automatizar integraciones y despliegues** mediante pipelines CI/CD para reducir el tiempo dedicado a merges y verificaciones manuales.
 
 En general, el sprint fue exitoso en resultado pero tiene oportunidad de mejora en la **distribución del esfuerzo a lo largo de los días**, lo que incrementaría la predictibilidad y reduciría el riesgo en sprints futuros.
-
+---
 ## 13. Reuniones Semanales
 [Reunion Semana 5](https://uniandes-my.sharepoint.com/:v:/g/personal/oj_gomezo1_uniandes_edu_co/IQAKnc0Ig_tOS5our0mtV0pvAZxFAZDcBD1bUxYZo8_zk3Y?e=ZXDtYn)
 [Reunion Semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/oj_gomezo1_uniandes_edu_co/IQAU9I5aFYCYT5hSZRrIFwfpARdV33TIXdTjNa70VOV5zyE?e=E0eemd)
