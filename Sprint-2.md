@@ -384,7 +384,17 @@ El siguiente burndown chart muestra el avance del equipo durante el Sprint 1 (13
 
 - **Semana 1 (13–20 abr):** el equipo completó aproximadamente el 40% del sprint (10.4 story points), con el avance más significativo entre el jueves 17 y el domingo 20 de abril.
 - **Semana 2 (21–26 abr):** se completó el 60% restante (15.6 story points), con el mayor esfuerzo concentrado entre el jueves 24 y el sábado 26 de abril, cerrando el sprint con 0 puntos pendientes.
+### Reflexión y Mejoras — Sprint 1
 
+El equipo cumplió satisfactoriamente el 100% de los puntos comprometidos (26 story points), lo que evidencia una buena capacidad de estimación. Sin embargo, el burndown chart revela un patrón de **avance concentrado al final de cada semana**, lo que representa el principal punto de mejora para el siguiente sprint.
+
+**Acciones propuestas:**
+
+- **Establecer metas intermedias por día o mitad de semana** para detectar bloqueos con anticipación y evitar presión al cierre del sprint.
+- **Reducir el tiempo de arranque** al inicio de cada semana, asegurando que las tareas estén claras desde el planning para comenzar a entregar valor desde el primer día.
+- **Automatizar integraciones y despliegues** mediante pipelines CI/CD para reducir el tiempo dedicado a merges y verificaciones manuales.
+
+En general, el sprint fue exitoso en resultado pero tiene oportunidad de mejora en la **distribución del esfuerzo a lo largo de los días**, lo que incrementaría la predictibilidad y reduciría el riesgo en sprints futuros.
 
 ## 13. Reuniones Semanales
 [Reunion Semana 5](https://uniandes-my.sharepoint.com/:v:/g/personal/oj_gomezo1_uniandes_edu_co/IQAKnc0Ig_tOS5our0mtV0pvAZxFAZDcBD1bUxYZo8_zk3Y?e=ZXDtYn)
