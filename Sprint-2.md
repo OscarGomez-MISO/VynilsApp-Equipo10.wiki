@@ -353,6 +353,7 @@ Para este sprint el equipo comprometió 4 historias de usuario con un total de *
 
 La velocidad se calculó tomando como referencia la HU01, cuya estimación detallada de actividades suma **600 minutos (10 horas)** para **5 puntos de historia**, estableciendo un ratio de **2 horas por punto**. Con 3.120 minutos disponibles para desarrollo (descontando las tareas transversales), el equipo puede completar **26 puntos de historia por sprint**.
 
+Para mayor detalle de la estimacion de la velocidad revisar : [CalculoVelocidad-Sprint1](https://uniandes-my.sharepoint.com/:x:/g/personal/oj_gomezo1_uniandes_edu_co/IQDjD3SUHvqIS7AKhMbcf6HwAdwPvTF0lKhQDUO-KGXnjtA?e=TShVV3)
 ---
 
 
