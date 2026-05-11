@@ -180,6 +180,8 @@ classDiagram
 
 ## 4. Estrategia de Pruebas
 
+[Link Estrategía de Pruebas Sprint 2](https://uniandes-my.sharepoint.com/:b:/g/personal/oj_gomezo1_uniandes_edu_co/IQCCwkb-S_rHRZqvUI3NRNi7ATHyaUlizuBpXlKw3YSw_uA?e=OVHPNI)
+
 ### 4.1 Enfoque de Pruebas
 Se continuó con una estrategia de validación continua integrada en el ciclo de vida del desarrollo. Para el Sprint 2, el enfoque se centró en asegurar la integridad de los datos en las operaciones de escritura (POST) y la correcta gestión de estados complejos en formularios dinámicos.
 
