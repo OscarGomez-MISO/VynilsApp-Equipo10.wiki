@@ -403,6 +403,39 @@ El equipo cumplió satisfactoriamente el 100% de los puntos comprometidos (26 st
 
 En general, el sprint fue exitoso en resultado pero tiene oportunidad de mejora en la **distribución del esfuerzo a lo largo de los días**, lo que incrementaría la predictibilidad y reduciría el riesgo en sprints futuros.
 
-## 13. Reuniones Semanales
-[Reunion Semana 5](https://uniandes-my.sharepoint.com/:v:/g/personal/oj_gomezo1_uniandes_edu_co/IQAKnc0Ig_tOS5our0mtV0pvAZxFAZDcBD1bUxYZo8_zk3Y?e=ZXDtYn)
-[Reunion Semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/oj_gomezo1_uniandes_edu_co/IQAU9I5aFYCYT5hSZRrIFwfpARdV33TIXdTjNa70VOV5zyE?e=E0eemd)
+---
+
+##  13. Análisis de Perfilamiento (Profiling)
+
+Se llevaron a cabo exhaustivas pruebas de rendimiento y perfilamiento de la aplicación utilizando el **Android Profiler** para garantizar la eficiencia en el uso de recursos y la fluidez de la interfaz de usuario. Las pruebas se distribuyeron en diferentes dispositivos y niveles de API para cubrir un espectro amplio de hardware.
+
+### 1. Dispositivos y Escenarios de Prueba
+
+| Dispositivo | Versión / API     | Historias de Usuario (HU) | Descripción del Test |
+| :--- |:------------------| :--- | :--- |
+| **Samsung S26 Ultra** | API 36.1 (Ext 21) | HU 01, HU 02, HU 03 | Monitoreo de carga masiva de álbumes, navegación a detalles y flujo de creación de comentarios iniciales. |
+| **Motorola Edge 60 Fusion** | API 36            | HU 04, HU 05, HU 06 | Perfilamiento de navegación en listas de artistas, coleccionistas y detalles de coleccionistas. |
+| **Kalley Black E** | API 34 (Ext 21)   | HU 07, HU 09 | Validación de rendimiento en formularios de creación de álbumes y adición de comentarios bajo persistencia de sesión. |
+
+### 2. Metodología de Perfilamiento
+Para cada Historia de Usuario se analizaron cuatro ejes críticos:
+
+*   **CPU:** Medición de picos de procesamiento durante las transiciones de pantalla y el parseo de datos JSON provenientes del API. Se utilizaron archivos `.trace` para identificar posibles bloqueos en el hilo principal.
+*   **Memoria (Memory):** Seguimiento del ciclo de vida de los ViewModels y la gestión de caché de imágenes con Glide. Se verificó que no existieran fugas de memoria (Memory Leaks) al navegar repetidamente entre listas y detalles.
+*   **Red (Network):** Inspección de las peticiones REST (GET y POST). Se validó que las cargas de imágenes y las respuestas del servidor no generaran cuellos de botella.
+*   **Energía (Energy):** Evaluación del impacto en la batería, asegurando que no existan procesos en segundo plano que mantengan el dispositivo activo innecesariamente.
+
+### 3. Hallazgos Principales
+*   **Optimización de Listas:** El uso de `LazyVerticalGrid` y `LazyColumn` en Compose permite mantener un uso de CPU bajo incluso en desplazamientos rápidos.
+*   **Gestión de Datos:** La implementación de estados reactivos con `StateFlow` asegura que la UI solo se recomponga cuando es necesario, optimizando el consumo de energía.
+*   **Persistencia:** Se validó que la gestión de sesiones en `UserSession` no genera un overhead significativo en la memoria.
+
+### 4. Conclusión
+La aplicación demuestra un comportamiento estable en los tres entornos de prueba. El rendimiento en dispositivos de gama entrada (como el Kalley Black E) es fluido, cumpliendo con los estándares de calidad definidos para este sprint.
+
+
+
+---
+## 14. Reuniones Semanales
+* [Reunion Semana 5](https://uniandes-my.sharepoint.com/:v:/g/personal/oj_gomezo1_uniandes_edu_co/IQAKnc0Ig_tOS5our0mtV0pvAZxFAZDcBD1bUxYZo8_zk3Y?e=ZXDtYn)
+* [Reunion Semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/oj_gomezo1_uniandes_edu_co/IQAU9I5aFYCYT5hSZRrIFwfpARdV33TIXdTjNa70VOV5zyE?e=E0eemd)
