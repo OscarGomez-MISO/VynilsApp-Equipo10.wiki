@@ -269,6 +269,7 @@ Información del APK generado al finalizar el sprint:
 ## 10. Retrospectiva Sprint 1
 *   **Resultado Retrospectiva:** [Restrospectiva MIRO](https://miro.com/app/board/uXjVHfnsFdQ=/?share_link_id=582812628900)
 <img alt="Retrospectiva-Equipo10" src="https://github.com/user-attachments/assets/a3df32e0-a306-49ed-bf49-79c5003466d9" />
+
 ---
 
 ## 11. Calidad en código - SonarQube
@@ -276,30 +277,30 @@ Información del APK generado al finalizar el sprint:
 Parte de la estrategia de mejora de código, el proyecto VynilsApp se ha integrado con SonarCloud para este Sprint 2. SonarQube es una poderosa herramienta que nos permite realizar análisis estático del código fuente para detectar bugs, vulnerabilidades de seguridad, code smells y deuda técnica, además de medir la cobertura de pruebas unitarias. Esto facilita mantener altos estándares de calidad, identificar problemas tempranamente y asegurar que el código sea mantenible, seguro y confiable a lo largo del tiempo.
 
 
-### 1. **Detección Automática de Issues**
+### 11.1. **Detección Automática de Issues**
 SonarCloud identificó problemas de código que fueron corregidos en commits posteriores, incluyendo:
 - Code smells en componentes de UI
 - Variables y constantes no utilizadas
 - Imports desordenados o innecesarios
 
-### 2. **Monitoreo de Cobertura**
+### 11.2. **Monitoreo de Cobertura**
 La integración con JaCoCo permite:
 - Ver el porcentaje de cobertura de tests unitarios (81.3%)
 - Identificar áreas del código sin cobertura
 - Establecer quality gates basados en cobertura mínima
 
-### 3. **Análisis de Seguridad**
+### 11.3. **Análisis de Seguridad**
 Identificación de:
 - Security hotspots que requieren revisión
 - Vulnerabilidades potenciales
 - Prácticas de código inseguras
 
-### 4. **Mantenibilidad**
+### 11.4. **Mantenibilidad**
 - Rating A en mantenibilidad indica código limpio
 - Detección de código duplicado (4.7%)
 - Sugerencias para mejorar la estructura del código
 
-### 5. **Integración Continua**
+### 11.5. **Integración Continua**
 El análisis se ejecuta automáticamente en cada push a `main`, asegurando que:
 - Nuevos cambios no degraden la calidad
 - Se mantengan los estándares establecidos
