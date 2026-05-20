@@ -86,6 +86,27 @@ Descripción del código desarrollado en el sprint.
 
 ---
 
+---
+
+## Análisis de Accesibilidad 
+
+### Primer Análisis
+
+Se realizó un primer scanner de la aplicación en un Samsung S26 Ultra con AccesibilityScanner dando como resultado 198 sugerencias distribuidas en las siguientes categorías:
+
+* Contraste de texto con 114 sugerencias
+* Texto no expuesto con 34 sugerencias
+* Descripciones de elementos con 9 sugerencias
+* Etiqueta del elemento con 41 sugerencias
+
+[Resultados del primer escaneo a la APP](https://uniandes-my.sharepoint.com/:u:/g/personal/oj_gomezo1_uniandes_edu_co/IQBAmFpKm7IqT7N8QIgRi4O-ASnpjU29gMCezR3mXI3bYxI?e=BiL4xV)
+
+### Ajustes Realizados
+
+### Segundo Análisis
+
+---
+
 ## APK generado
 
 Información del APK generado al finalizar el sprint.
