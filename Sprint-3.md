@@ -83,6 +83,26 @@ Descripción del código desarrollado en el sprint.
 
 ## Calidad en código
 
+### Ajuste incidencia de seguridad S6358
+
+Se cambio el parámetro allowBackup de true a false y asi evitar que la aplicación realice copias de seguridad de los datos ya que no es necesario para esta aplicación
+
+`<application
+    android:allowBackup="false"
+    ... >`
+
+### Ajuste incidencia de seguridad S5332
+
+Se agregó parámetro específico en el manifest de la app
+
+`<application
+    ...
+    android:networkSecurityConfig="@xml/network_security_config"
+    android:usesCleartextTraffic="false">`
+
+## Ajuste incidencia de seguridad S8569
+
+Se bloquearon las dependencias configurando el archvivo buiild.gradle.ks  y generando el gradle.lockfile
 
 ---
 
