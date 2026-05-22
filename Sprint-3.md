@@ -71,13 +71,9 @@ Listado de scripts automatizados.
 
 ---
 
-## Código Implementado
-
-Descripción del código desarrollado en el sprint.
-
-- Módulos implementados
-- Clases principales
-- Cambios relevantes en el repositorio
+## Pruebas Exploratorias 
+### Monkeys
+<img alt="image" src="https://github.com/user-attachments/assets/ccac86d4-040e-4478-865f-6857c348729a" />
 
 ---
 
