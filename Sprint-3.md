@@ -332,7 +332,7 @@ La velocidad del Sprint 2 se mantuvo en **26 story points**, dado que la capacid
 ### Gráfica de Burndown — Sprint 2
 
 El siguiente burndown chart muestra el avance del equipo durante el Sprint 2 (27 de abril al 10 de mayo de 2025). En esta iteración el equipo mostró un mejor desempeño respecto al sprint anterior, completando el 70% del trabajo en la primera semana y finalizando todos los puntos comprometidos el **jueves 8 de mayo**, dos días antes del cierre oficial del sprint.
-<img width="1785" height="882" alt="burndown_sprint3" src="https://github.com/user-attachments/assets/169cc91b-738d-4a5f-b249-6baa2c54791a" />
+<img width="1920" height="1082" alt="burndown_sprint3" src="https://github.com/user-attachments/assets/169cc91b-738d-4a5f-b249-6baa2c54791a" />
 
 
 
