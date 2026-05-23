@@ -498,7 +498,7 @@ En general, el Sprint 2 consolidó la velocidad del equipo en 26 story points y 
 * [Reunion Semana 8](https://uniandes-my.sharepoint.com/:v:/g/personal/oj_gomezo1_uniandes_edu_co/IQBgEYRvDT5qTqTKyWgyjcmSAWbbmVvgPj99pUc28-a03Oo?e=wTI8d4)
 
 ## 15. Retrospectiva Sprint 3
-*   **Resultado Retrospectiva:** [Restrospectiva MIRO](https://miro.com/app/board/uXjVHfnsFdQ=/?share_link_id=582812628900)
+*   **Resultado Retrospectiva:** [Restrospectiva MIRO](https://miro.com/app/board/uXjVHfnsFdQ=/?share_link_id=658132580762)
 <img width="1339" height="746" alt="Retrospectiva-Sprint2-Equipo10" src="https://github.com/user-attachments/assets/e4bd8ce5-9c56-4671-836e-5c50ff20a58a" />
 
 
