@@ -497,9 +497,18 @@ En general, el Sprint 2 consolidó la velocidad del equipo en 26 story points y 
 * [Reunion Semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/oj_gomezo1_uniandes_edu_co/IQDot7os3htRQLkE5w9hJ4b6AdOkExsZyfbtFUNayuT2WPU?e=4RgVSu)
 * [Reunion Semana 8](https://uniandes-my.sharepoint.com/:v:/g/personal/oj_gomezo1_uniandes_edu_co/IQBgEYRvDT5qTqTKyWgyjcmSAWbbmVvgPj99pUc28-a03Oo?e=wTI8d4)
 
-## 15. Retrospectiva Sprint 2
+## 15. Retrospectiva Sprint 3
 *   **Resultado Retrospectiva:** [Restrospectiva MIRO](https://miro.com/app/board/uXjVHfnsFdQ=/?share_link_id=582812628900)
-<img alt="Retrospectiva-Equipo10" src="https://github.com/user-attachments/assets/a3df32e0-a306-49ed-bf49-79c5003466d9" />
+<img width="1339" height="746" alt="Retrospectiva-Sprint2-Equipo10" src="https://github.com/user-attachments/assets/e4bd8ce5-9c56-4671-836e-5c50ff20a58a" />
+
+
+- Como equipo, realizar consultas en Slack para tener claridad sobre lo que se espera en cada una de las rúbricas y evitar comentarios como el del Sprint 2, donde se indicó que no se encontraban las gráficas del profiler esperadas.
+
+- Sacar el tiempo necesario para revisar los PR de los compañeros, evitando que se acumulen. Con esto, también se puede contribuir a mejorar la resolución de conflictos en el código.
+
+- Adjuntar capturas de pantalla en los PR que evidencien la ejecución de las pruebas y la nueva funcionalidad implementada.
+
+- Realizar la revisión de la estrategia de pruebas al inicio de cada semana y antes del envío del sprint, con el fin de garantizar que se encuentre actualizada y que cumpla con lo solicitado en la entrega, dado que esta evoluciona durante el desarrollo.
 
 ---
 
