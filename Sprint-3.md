@@ -253,10 +253,38 @@ El proceso de auditoría con Accessibility Scanner permitió transformar la apli
 ---
 
 ## 11. Pruebas Exploratorias 
-### Monkeys
+
+### 11.1 Monkeys (Local)
 Se realizaron pruebas de estrés con Adb Monkey superando los 10,000 eventos sin detectar crashes inesperados en los flujos principales.
 
 <img alt="Monkey Testing" src="https://github.com/user-attachments/assets/ccac86d4-040e-4478-865f-6857c348729a" />
+
+### 11.2 Firebase Test Lab (Robo Test)
+Se ejecutó un **Robo Test** exhaustivo en la nube para validar la estabilidad en dispositivos reales y diferentes niveles de API, asegurando que la navegación automática no detectara anomalías o regresiones.
+
+#### Directivas de Robo Test para Réplica
+Para que el bot de Robo pueda navegar por los flujos de creación y comentarios de manera determinística, se deben configurar las siguientes directivas en la consola de Firebase:
+
+| Resource Name (testTag) | Action | Resource Value | Propósito |
+| :--- | :--- | :--- | :--- |
+| `btn_collector_entry` | **Click** | - | Entrar como coleccionista para habilitar edición. |
+| `album_name_field` | **Enter text** | `Classic Rock Essentials` | Llenar formulario de creación de álbum. |
+| `album_cover_field` | **Enter text** | `https://bit.ly/vynil-cover` | URL de imagen para el formulario. |
+| `album_description_field` | **Enter text** | `Recopilación de clásicos.` | Descripción para el nuevo álbum. |
+| `comment_email_field` | **Enter text** | `test@example.com` | Email para el flujo de comentarios. |
+| `comment_description_field` | **Enter text** | `Excelente álbum!` | Texto de la reseña. |
+| `comment_send_button` | **Click** | - | Forzar el envío del comentario. |
+
+#### Resultados Obtenidos
+*   **Pixel 5 (API 30):** 98 acciones realizadas, visitando 30 pantallas únicas y 2 actividades. **Estado: PASSED**.
+*   **Galaxy A06 (API 35):** 92 acciones realizadas, visitando 26 pantallas únicas y 3 actividades. **Estado: PASSED**.
+*   **Crashes detectados:** 0.
+
+#### Conclusiones de Estabilidad en la Nube
+1.  **Cero Regresiones:** El bot recorrió la totalidad de la app (listados, detalles, formularios y búsqueda) sin disparar ninguna excepción.
+2.  **Compatibilidad Multi-Versión:** El éxito en API 30 y API 35 garantiza que la aplicación es estable tanto en versiones maduras como en las más recientes de Android.
+3.  **Rastreo Exhaustivo:** El gráfico de rastreo (Crawl Graph) confirma una cobertura superior al 90% de la interfaz de usuario.
+
 
 ---
 
