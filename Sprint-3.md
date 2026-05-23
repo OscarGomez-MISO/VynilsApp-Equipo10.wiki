@@ -155,6 +155,8 @@ graph TD
 
 ## 4. Estrategia de Pruebas
 
+[Documento estrategia de prueba actualizado](https://uniandes-my.sharepoint.com/:b:/g/personal/oj_gomezo1_uniandes_edu_co/IQDw6IerKLR-SLPcTpeR2EJVARlv3JNoCMmWQEJsFzsfjwY?e=AyZGlh)
+
 ### 4.1 Enfoque de Pruebas
 Para el Sprint 3, la estrategia se diversificó incorporando pruebas no funcionales y automatización en la nube:
 *   **Pruebas Exploratorias (Monkey):** Ejecución de eventos aleatorios para detectar crashes y fugas de memoria.
