@@ -295,4 +295,4 @@ Se resolvieron las principales incidencias de seguridad:
 *   **Integridad de dependencias:** Bloqueo de versiones de librerías para prevenir ataques de cadena de suministro.
 
 ---
-*Documentación generada para el cierre del Sprint 3 - Equipo 10*
+
