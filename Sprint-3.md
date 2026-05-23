@@ -189,6 +189,7 @@ Para el Sprint 3, la estrategia se diversificó incorporando pruebas no funciona
 | **BUG-07** | APK no firmado rechazado por Firebase Test Lab. | Resuelto | Se configuró `signingConfig` en la variante release usando las llaves de debug. |
 | **BUG-08** | Elementos iconográficos sin descripción para TalkBack. | Resuelto | Se añadieron `contentDescription` descriptivos en todas las pantallas. |
 | **BUG-09** | Vulnerabilidad Sonar: allowBackup habilitado por defecto. | Resuelto | Se deshabilitó explícitamente en el `AndroidManifest.xml`. |
+| **BUG-10** | Crash (ClassCastException) en Release debido a R8/ProGuard. | Resuelto | Se implementaron reglas de ofuscación para mantener ViewModels y modelos de datos. |
 
 ---
 
@@ -198,7 +199,9 @@ Para el Sprint 3, la estrategia se diversificó incorporando pruebas no funciona
     *   Ajuste incidencia **S6358**: `android:allowBackup="false"`.
     *   Ajuste incidencia **S5332**: Desactivación de `usesCleartextTraffic` y configuración de seguridad de red.
     *   Ajuste incidencia **S8569**: Implementación de **Dependency Locking** con `.lockfile`.
-*   **Infraestructura:** Firma de APK de release para compatibilidad con herramientas de terceros.
+*   **Infraestructura:** 
+    *   Firma de APK de release para compatibilidad con herramientas de terceros.
+    *   Configuración de **ProGuard/R8 rules** para asegurar la integridad de la reflexión en GSON y la instanciación de ViewModels en la versión de producción.
 
 ---
 
