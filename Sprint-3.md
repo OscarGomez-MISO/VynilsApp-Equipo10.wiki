@@ -294,5 +294,64 @@ Se resolvieron las principales incidencias de seguridad:
 *   **Comunicaciones seguras:** Forzado de HTTPS mediante `NetworkSecurityConfig`.
 *   **Integridad de dependencias:** Bloqueo de versiones de librerías para prevenir ataques de cadena de suministro.
 
+## 13. Calculo Velocidad Iteracion 2 y Burndown chart
+
+### Historias de Usuario Seleccionadas
+
+| ID | Historia de Usuario | Descripción | Autor | Story Points |
+|----|---------------------|-------------|-------|:------------:|
+| [HU05](HU05) | Visualizar listado de coleccionistas | Como usuario quiero ver el listado de coleccionistas registrados para conocer los coleccionistas disponibles en la aplicación. | Equipo 10 | 5 |
+| [HU06](HU06) | Visualizar detalle de coleccionista | Como usuario quiero ver el perfil y colección de un coleccionista para conocer su biografía, estadísticas y álbumes asociados. | Equipo 10 | 8 |
+| [HU07](HU07) | Crear un álbum | Como usuario quiero registrar un álbum nuevo mediante un formulario para ampliar el catálogo de la aplicación. | Equipo 10 | 8 |
+| [HU09](HU09) | Comentar un álbum | Como usuario quiero agregar reseñas y puntaje a un álbum para compartir mi opinión sobre él. | Equipo 10 | 5 |
+
+**Total: 26 story points — 52 horas de desarrollo**
+
+Para este sprint el equipo comprometió 4 historias de usuario con un total de **26 puntos de historia**, lo que equivale a **52 horas de desarrollo efectivo** (a razón de 2 horas por punto de historia), manteniendo la misma capacidad del sprint anterior: 64 horas totales entre los 4 integrantes del equipo durante 2 semanas (8 horas semanales por persona), con 12 horas destinadas a ceremonias Scrum.
+
 ---
+
+### Velocidad del Equipo
+
+| Parámetro | Valor |
+|-----------|-------|
+| Número de desarrolladores | 4 |
+| Horas por semana por persona | 8h |
+| Duración del sprint | 2 semanas |
+| Capacidad total del sprint | 64h |
+| Tareas transversales | 12h |
+| Horas disponibles para desarrollo | 52h |
+| **Velocidad del Sprint 2** | **26 story points** |
+
+Para mayor detalle de la estimación de la velocidad revisar: [CalculoVelocidad-Sprint1](https://uniandes-my.sharepoint.com/:x:/g/personal/oj_gomezo1_uniandes_edu_co/IQDjD3SUHvqIS7AKhMbcf6HwAdwPvTF0lKhQDUO-KGXnjtA?e=TShVV3)
+
+La velocidad del Sprint 2 se mantuvo en **26 story points**, dado que la capacidad del equipo no tuvo variaciones respecto al Sprint 1 y los resultados de la iteración anterior validaron que la estimación fue precisa. Por esta razón no se realizó un nuevo cálculo de velocidad ni se requirió una nueva historia de usuario de referencia.
+
+---
+
+### Gráfica de Burndown — Sprint 2
+
+El siguiente burndown chart muestra el avance del equipo durante el Sprint 2 (27 de abril al 10 de mayo de 2025). En esta iteración el equipo mostró un mejor desempeño respecto al sprint anterior, completando el 70% del trabajo en la primera semana y finalizando todos los puntos comprometidos el **jueves 8 de mayo**, dos días antes del cierre oficial del sprint.
+<img width="1785" height="882" alt="burndown_sprint3" src="https://github.com/user-attachments/assets/169cc91b-738d-4a5f-b249-6baa2c54791a" />
+
+
+
+- **Semana 1 (27 abr – 4 may):** el equipo completó aproximadamente el 70% del sprint (18.2 story points), con el avance más significativo entre el jueves 1 y el domingo 4 de mayo.
+- **Semana 2 (5–10 may):** se completó el 30% restante (7.8 story points), cerrando el sprint anticipadamente el **jueves 8 de mayo** con 0 puntos pendientes.
+
+---
+
+### Reflexión y Mejoras — Sprint 2
+
+El equipo demostró una mejora notable respecto al Sprint 1, completando el sprint **dos días antes de la fecha límite** y logrando una distribución del esfuerzo más uniforme durante la primera semana. Esto refleja que las acciones de mejora propuestas en la retrospectiva anterior tuvieron un impacto positivo.
+
+**Acciones propuestas:**
+
+- **Mantener el ritmo de arranque temprano** logrado en este sprint como práctica estándar del equipo para los siguientes sprints.
+- **Aprovechar el tiempo sobrante** al finalizar anticipadamente para iniciar refinamiento del backlog o investigación técnica del siguiente sprint.
+- **Continuar con la automatización** de integraciones y despliegues para sostener la cadencia de entrega.
+
+En general, el Sprint 2 consolidó la velocidad del equipo en 26 story points y evidenció una madurez creciente en la planificación y ejecución, sentando una base sólida para las iteraciones siguientes.
+
+
 
