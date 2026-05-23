@@ -234,6 +234,22 @@ Se detectaron inicialmente **198 sugerencias** (Samsung S26 Ultra):
 2.  **TalkBack:** Asignación de `contentDescription` dinámicos (ej: "Calificación: 4 de 5 estrellas").
 3.  **Semántica:** Uso de `LiveRegions` para anunciar cambios de estado en formularios.
 
+### Segundo Análisis - AccesibilityScanner
+Despues de aplicados los ajustes, la herramienta analizadora detectó  **37 sugerencias** (Samsung S26 Ultra):
+*   Contraste de texto: 7 sugerencias.
+*   Texto no expuesto: 29 sugerencias.
+*   Descripciones de elementos: 0 sugerencias.
+*   Etiqueta de elemento editable: 1 sugerencias.
+
+### Conclusiones de AccesibilityScanner
+1. Según lo anterior se obtuvo una mejora cuantitativa considerable de las sugerencias pasando de 198 a 37 representando el 81.3% en la reducción de las barreras de accesibilidad de la aplicación.
+2. Para destacar que la categoría "Descripciones de Elementos" pasó de 9 a 0, logrando que todos los elementos iconográficos y decorativos tengan un propósito claro para los usuarios de TalKBack garantizando una navegación autónoma para los usuarios con discapacidad visual. 
+3. Con la reducción masiva en la categoría "Contraste de texto" de 114 a solo 7 indica que la aplicación ahora está cumpliendo el estándar WCAG AA casi en su totalidad.
+4. La implementación de LiveRegions y Semática permitió resolver casi todos los errores de la categoría "Etiquetas de elementos" pasando de 41 a 1 sugerencia.
+5. Identificamos una nueva oportunidad de mejora que dejamos como deuda técnica residual frente a la categoría de "Texto no expuesto" la cual sigue con 29 sugerencias, aunque esto no bloque la aplicación funcionalmente, la subsanación de estas sugerencias puede ser el siguiente paso para entrar al nivel AAA de Accesibilidad.
+
+### Resumen General de Accessibility Scanner
+El proceso de auditoría con Accessibility Scanner permitió transformar la aplicación de una fase puramente funcional a una inclusiva. Al cierre del Sprint 3, se eliminaron el 100% de los bloqueos por falta de descripción de elementos y el 94% de los problemas de contraste. Si bien persiste un margen de mejora en 'Texto no expuesto', la aplicación hoy garantiza una experiencia fluida y digna para usuarios que dependen de herramientas de asistencia, cumpliendo con los estándares de contraste WCAG AA.
 ---
 
 ## 11. Pruebas Exploratorias 
