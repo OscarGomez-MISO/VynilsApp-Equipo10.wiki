@@ -493,5 +493,9 @@ El equipo demostró una mejora notable respecto al Sprint 1, completando el spri
 
 En general, el Sprint 2 consolidó la velocidad del equipo en 26 story points y evidenció una madurez creciente en la planificación y ejecución, sentando una base sólida para las iteraciones siguientes.
 
+## 14. Reuniones Semanales
+* [Reunion Semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/oj_gomezo1_uniandes_edu_co/IQDot7os3htRQLkE5w9hJ4b6AdOkExsZyfbtFUNayuT2WPU?e=4RgVSu)
+* [Reunion Semana 8](https://uniandes-my.sharepoint.com/:v:/g/personal/oj_gomezo1_uniandes_edu_co/IQBgEYRvDT5qTqTKyWgyjcmSAWbbmVvgPj99pUc28-a03Oo?e=wTI8d4)
+
 
 
