@@ -289,10 +289,150 @@ Para que el bot de Robo pueda navegar por los flujos de creación y comentarios 
 ---
 
 ## 12. Calidad en código - SonarCloud
-Se resolvieron las principales incidencias de seguridad:
-*   **Aislamiento de datos:** Desactivación de backups automáticos.
-*   **Comunicaciones seguras:** Forzado de HTTPS mediante `NetworkSecurityConfig`.
-*   **Integridad de dependencias:** Bloqueo de versiones de librerías para prevenir ataques de cadena de suministro.
+# Reporte Calidad de Código SonarQube - Sprint 3
+
+## 11. Calidad en código - SonarQube
+
+En el Sprint 3 se continuó con la estrategia de mejora de calidad de código iniciada en el Sprint 2, profundizando en la resolución de issues detectados por SonarCloud. El enfoque estuvo en reducir la complejidad cognitiva, eliminar dispatchers hardcodeados, adoptar extensiones KTX de Android y resolver los Security Hotspots relacionados con la verificación de dependencias. El Quality Gate finalizó en estado **Passed**.
+
+---
+
+### Evolución Sprint 2 → Sprint 3
+
+| Métrica | Sprint 2 | Sprint 3 | Cambio |
+|---------|----------|----------|--------|
+| Quality Gate | ❌ Failed | ✅ Passed | ✅ Corregido |
+| Security issues | 4 — Rating **C** | 0 — Rating **A** | ✅ -4 issues |
+| Reliability issues | 0 — Rating A | 0 — Rating A | ✅ Mantenido |
+| Maintainability issues | 56 — Rating A | 16 — Rating A | ✅ -40 issues |
+| Security Hotspots | 3 sin revisar (0%) | 3 revisados (100%) | ✅ +100% |
+| Coverage | 81.3% | 79.4% | ↘ -1.9% |
+| Duplications | 4.7% | 3.8% | ✅ -0.9% |
+
+#### Res
+<img width="1156" height="684" alt="resumengeneralsonar1sprint2" src="https://github.com/user-attachments/assets/af6a7a3b-16c9-441a-82f0-6e3c2d1c8cb7" />
+umen Sprint 2 (referencia)
+
+<img width="1172" height="439" alt="resumengeneralsonar2sprint2" src="https://github.com/user-attachments/assets/ca795477-0067-4440-87e0-8590fd97fe4d" />
+
+---
+
+### 11.1. Issues Resueltos por Archivo
+
+#### `ui/albums/albumDetail/AlbumDetailScreen.kt`
+| # | Issue | Resolución |
+|---|-------|------------|
+| 1 | 16 parámetros en `CommentSheetForm` | Se creó `data class CommentFormData` agrupando los 10 campos del formulario; la función bajó a 7 parámetros |
+| 2 | `Int.toDrawable` × 4 | `ColorDrawable(0xFF2E2824.toInt())` reemplazado por `0xFF2E2824.toInt().toDrawable()` con import KTX |
+
+#### `data/AlbumRepository.kt` y `data/CollectorRepository.kt`
+| # | Issue | Resolución |
+|---|-------|------------|
+| 1–8 | Avoid hardcoded dispatchers + Remove pointless dispatcher × 4 c/u | Eliminados los bloques `withContext(Dispatchers.IO)` — Retrofit maneja el threading internamente en sus `suspend fun` |
+
+#### `data/ArtistRepository.kt`
+| # | Issue | Resolución |
+|---|-------|------------|
+| 1 | Avoid hardcoded dispatchers — `getArtists` | `withContext(Dispatchers.IO)` reemplazado por `coroutineScope { }`, preservando la ejecución paralela de músicos y bandas |
+| 2 | Avoid hardcoded dispatchers — `getArtistById` | Eliminado `withContext`; la función retorna directamente el `if/else` |
+
+#### `ui/artists/artistDetail/ArtistDetailScreen.kt`
+| # | Issue | Resolución |
+|---|-------|------------|
+| 1–4 | `Int.toDrawable` × 4 | `ColorDrawable` reemplazado por extensión KTX `toDrawable()` |
+| 5–7 | Literal "Funcionalidad en desarrollo" × 3 | Movido a `strings.xml` y referenciado con `stringResource(R.string.msg_feature_in_development)` |
+
+#### `ui/albums/createAlbum/CreateAlbumScreen.kt`
+| # | Issue | Resolución |
+|---|-------|------------|
+| 1 | Variable local `context` no usada | Eliminada la declaración redundante |
+| 2 | Parámetro `isFormValid` no usado | Eliminado el parámetro y sus dos call sites |
+| 3–4 | `menuAnchor()` deprecated × 2 | Reemplazado por `.menuAnchor(MenuAnchorType.PrimaryNotEditable)` |
+
+#### `ui/albums/AlbumsScreen.kt`, `ui/artists/ArtistsScreen.kt`, `ui/collectors/collectorDetail/CollectorDetailScreen.kt`
+| # | Issue | Resolución |
+|---|-------|------------|
+| 1–2 c/u | `Int.toDrawable` × 2 | `ColorDrawable(0xFF2E2824.toInt())` → `0xFF2E2824.toInt().toDrawable()` |
+
+#### `ui/main/UserSession.kt`
+| # | Issue | Resolución |
+|---|-------|------------|
+| 1–2 | `SharedPreferences.edit` KTX × 2 | Patrón `.edit().putX(...).apply()` → `prefs.edit { ... }` con import `androidx.core.content.edit` |
+
+#### `ui/albums/albumDetail/CommentViewModel.kt`
+| # | Issue | Resolución |
+|---|-------|------------|
+| 1 | Cognitive Complexity 23 → 15 | Se extrajeron métodos privados `resolveCollectorId` y `tryCreateCollector`; `postComment` quedó lineal |
+
+#### `build.gradle.kts` (raíz) — Security Hotspots
+| # | Issue | Resolución |
+|---|-------|------------|
+| 1 | Lockfile missing | Creado `gradle.lockfile` en raíz (formato `empty=` para proyectos sin configuraciones propias) |
+| 2 | `verification-metadata.xml` missing | Generado `gradle/verification-metadata.xml` con checksums SHA-256 via `--write-verification-metadata sha256 assembleDebug` |
+
+#### Resumen de issues por naturaleza
+
+| Naturaleza | Cantidad | Archivos afectados | Acción |
+|------------|----------|--------------------|--------|
+| **Hardcoded dispatchers** | 10 | `AlbumRepository`, `CollectorRepository`, `ArtistRepository` | Eliminados `withContext(Dispatchers.IO)` redundantes; `coroutineScope` donde se necesitaba scope |
+| **API deprecada** | 6 | `AlbumDetailScreen`, `AlbumsScreen`, `ArtistsScreen`, `ArtistDetailScreen`, `CollectorDetailScreen` | `ColorDrawable(int)` → extensión KTX `toDrawable()` |
+| **String duplicado** | 4 | `AlbumDetailScreen`, `ArtistDetailScreen` | String literal hardcodeado extraído a `strings.xml` |
+| **Complejidad cognitiva** | 2 | `AlbumDetailScreen`, `CommentViewModel` | Extracción de métodos privados; agrupación de parámetros en data class |
+| **Código muerto** | 2 | `CreateAlbumScreen` | Variable `context` no usada y parámetro `isFormValid` no usado eliminados |
+| **SharedPreferences legacy** | 2 | `UserSession` | API `.edit().apply()` → extensión KTX `prefs.edit { }` |
+| **Security Hotspot** | 2 | `build.gradle.kts` | `gradle.lockfile` y `verification-metadata.xml` generados y commiteados |
+| **TOTAL** | **28** | **12 archivos** | — |
+
+
+---
+
+### 11.2. Monitoreo de Cobertura
+
+- **Cobertura total:** 79.4% (medida con JaCoCo integrado a SonarCloud)
+- Pruebas unitarias cubren ViewModels, Repositories y casos de uso principales
+- Las pantallas UI (`*Screen.kt`) están excluidas del análisis de cobertura (`sonar.coverage.exclusions`)
+
+### 11.3. Análisis de Seguridad
+
+- **Security:** Rating A — 0 vulnerabilidades
+- **Reliability:** Rating A — 0 bugs
+- **Security Hotspots Reviewed:** 100% — todos los hotspots revisados y marcados como seguros en SonarCloud
+- Los hotspots de verificación de dependencias fueron resueltos con `gradle.lockfile` y `verification-metadata.xml`
+
+### 11.4. Mantenibilidad
+
+- **Rating A** en mantenibilidad
+- 16 code smells restantes (ninguno crítico)
+- Reducción de complejidad cognitiva en `AlbumDetailScreen` (33 → 15) y `CommentViewModel` (23 → 15)
+- Duplicaciones: 3.8% (mejoró vs 4.7% en Sprint 2)
+
+### 11.5. Integración Continua
+
+El análisis de SonarCloud se ejecuta automáticamente en cada push a `main` mediante el workflow de GitHub Actions. En el Sprint 3 se corrigió adicionalmente el permiso `contents: read` moviéndolo del nivel workflow al nivel job (principio de mínimo privilegio).
+
+---
+
+### Resultados Sprint 3
+
+**Quality Gate: Passed ✅** — Último análisis: 23/05/2026
+
+| Métrica | Valor | Rating |
+|---------|-------|--------|
+| Security | 0 | A |
+| Reliability | 0 | A |
+| Maintainability | 16 | A |
+| Hotspots Reviewed | 100% | A |
+| Coverage | 79.4% | — |
+| Duplications | 3.8% | — |
+| Lines of Code | 4.1k | — |
+
+<img width="1138" height="278" alt="SonarSprint3" src="https://github.com/user-attachments/assets/f4b69a69-cc82-4607-9abe-302dae6084da" />
+
+
+Más información: https://sonarcloud.io/project/overview?id=OscarGomez-MISO_VynilsApp-Equipo10
+
+
+
 
 ## 13. Calculo Velocidad Iteracion 2 y Burndown chart
 
