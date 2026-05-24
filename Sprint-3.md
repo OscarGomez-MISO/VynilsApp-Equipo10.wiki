@@ -20,7 +20,7 @@ Para este sprint, el foco se centró en la optimización y robustez de las histo
 ## 3. Arquitectura
 Se mantiene la arquitectura **MVVM + Clean Architecture**, integrando herramientas de análisis estático y pruebas en la nube.
 
-### 3.1 Diagrama de Componentes
+### Diagrama de Componentes
 ```mermaid
 graph TB
     classDef viewClass    fill:#1E3A5F,stroke:#4A90D9,color:#fff,font-weight:bold
@@ -109,7 +109,7 @@ graph TB
     class Sonar,Jacoco,Firebase,Monkey testClass
 ```
 
-### 3.2 Diagrama de Paquetes
+### Diagrama de Paquetes
 ```mermaid
 graph TD
     subgraph APP [com.example.vynilsappequipo10]
@@ -148,7 +148,7 @@ graph TD
     DATA -.-> DOMAIN
 ```
 
-### 3.3 Diagrama de Clases
+### Diagrama de Clases
 *Sin cambios significativos respecto al Sprint 2, manteniendo el modelo de datos y la orquestación mediante Repositorios.*
 
 ---
@@ -157,18 +157,18 @@ graph TD
 
 [Documento estrategia de prueba actualizado](https://uniandes-my.sharepoint.com/:b:/g/personal/oj_gomezo1_uniandes_edu_co/IQDw6IerKLR-SLPcTpeR2EJVARlv3JNoCMmWQEJsFzsfjwY?e=AyZGlh)
 
-### 4.1 Enfoque de Pruebas
+### Enfoque de Pruebas
 Para el Sprint 3, la estrategia se diversificó incorporando pruebas no funcionales y automatización en la nube:
 *   **Pruebas Exploratorias (Monkey):** Ejecución de eventos aleatorios para detectar crashes y fugas de memoria.
 *   **Firebase Test Lab (Robo Test):** Validación de navegación automática en múltiples configuraciones de dispositivos reales y virtuales en la nube.
 *   **Auditoría de Accesibilidad:** Uso de *Accessibility Scanner* y TalkBack para asegurar el cumplimiento de estándares inclusivos.
 
-### 4.2 Tipos de Pruebas
+### Tipos de Pruebas
 *   **E2E Automatizadas:** Ejecución en emulador local y Firebase.
 *   **Unitarias:** Cobertura extendida a casos de borde en ViewModels.
 *   **Análisis Estático:** Integración continua con SonarCloud para bloqueo de código con vulnerabilidades.
 
-### 4.3 Herramientas Utilizadas
+### Herramientas Utilizadas
 *   **Adb Monkey:** Generación de eventos de usuario aleatorios.
 *   **Firebase Test Lab:** Testing en la nube.
 *   **Accessibility Scanner:** Auditoría visual de accesibilidad.
@@ -256,11 +256,12 @@ Despues de aplicados los ajustes, la herramienta analizadora detectó  **37 suge
 
 ### Resumen General de Accessibility Scanner
 El proceso de auditoría con Accessibility Scanner permitió transformar la aplicación de una fase puramente funcional a una inclusiva. Al cierre del Sprint 3, se eliminaron el 100% de los bloqueos por falta de descripción de elementos y el 94% de los problemas de contraste. Si bien persiste un margen de mejora en 'Texto no expuesto', la aplicación hoy garantiza una experiencia fluida y digna para usuarios que dependen de herramientas de asistencia, cumpliendo con los estándares de contraste WCAG AA.
+
 ---
 
 ## 11. Pruebas Exploratorias 
 
-### 11.1 Monkeys (Local)
+### Monkeys (Local)
 
 #### Soporte de Resultados
 
@@ -270,7 +271,7 @@ Se realizaron pruebas de estrés con Adb Monkey superando los 10,000 eventos sin
 
 <img alt="Monkey Testing" src="https://github.com/user-attachments/assets/ccac86d4-040e-4478-865f-6857c348729a" />
 
-### 11.2 Firebase Test Lab (Robo Test)
+### Firebase Test Lab (Robo Test)
 
 #### Soporte de Resultados
 
@@ -301,7 +302,6 @@ Para que el bot de Robo pueda navegar por los flujos de creación y comentarios 
 2.  **Compatibilidad Multi-Versión:** El éxito en API 30 y API 35 garantiza que la aplicación es estable tanto en versiones maduras como en las más recientes de Android.
 3.  **Rastreo Exhaustivo:** El gráfico de rastreo (Crawl Graph) confirma una cobertura superior al 90% de la interfaz de usuario.
 
-
 ---
 
 ## 12. Perfilamiento
@@ -310,14 +310,13 @@ Para que el bot de Robo pueda navegar por los flujos de creación y comentarios 
 
 [Link Evidencia](https://uniandes-my.sharepoint.com/:f:/g/personal/oj_gomezo1_uniandes_edu_co/IgAYZB-t6luSQ4ZSqMCeTJGeAQqmxXvXtGCrndT0cCIzsr8?e=T2kFWo)
 
+---
 
 ## 13. Calidad en código - SonarCloud
 
 ### Reporte Calidad de Código SonarQube - Sprint 3
 
 En el Sprint 3 se continuó con la estrategia de mejora de calidad de código iniciada en el Sprint 2, profundizando en la resolución de issues detectados por SonarCloud. El enfoque estuvo en reducir la complejidad cognitiva, eliminar dispatchers hardcodeados, adoptar extensiones KTX de Android y resolver los Security Hotspots relacionados con la verificación de dependencias. El Quality Gate finalizó en estado **Passed**.
-
----
 
 ### Evolución Sprint 2 → Sprint 3
 
@@ -336,8 +335,6 @@ En el Sprint 3 se continuó con la estrategia de mejora de calidad de código in
 umen Sprint 2 (referencia)
 
 <img width="1172" height="439" alt="resumengeneralsonar2sprint2" src="https://github.com/user-attachments/assets/ca795477-0067-4440-87e0-8590fd97fe4d" />
-
----
 
 ### Issues Resueltos por Archivo
 
@@ -406,8 +403,6 @@ umen Sprint 2 (referencia)
 | **TOTAL** | **28** | **12 archivos** | — |
 
 
----
-
 ### Monitoreo de Cobertura
 
 - **Cobertura total:** 79.4% (medida con JaCoCo integrado a SonarCloud)
@@ -432,8 +427,6 @@ umen Sprint 2 (referencia)
 
 El análisis de SonarCloud se ejecuta automáticamente en cada push a `main` mediante el workflow de GitHub Actions. En el Sprint 3 se corrigió adicionalmente el permiso `contents: read` moviéndolo del nivel workflow al nivel job (principio de mínimo privilegio).
 
----
-
 ### Resultados Sprint 3
 
 **Quality Gate: Passed ✅** — Último análisis: 23/05/2026
@@ -450,11 +443,9 @@ El análisis de SonarCloud se ejecuta automáticamente en cada push a `main` med
 
 <img width="1138" height="278" alt="SonarSprint3" src="https://github.com/user-attachments/assets/f4b69a69-cc82-4607-9abe-302dae6084da" />
 
-
 Más información: https://sonarcloud.io/project/overview?id=OscarGomez-MISO_VynilsApp-Equipo10
 
-
-
+---
 
 ## 14. Calculo Velocidad Iteracion 2 y Burndown chart
 
@@ -470,8 +461,6 @@ Más información: https://sonarcloud.io/project/overview?id=OscarGomez-MISO_Vyn
 **Total: 26 story points — 52 horas de desarrollo**
 
 Para este sprint el equipo comprometió 4 historias de usuario con un total de **26 puntos de historia**, lo que equivale a **52 horas de desarrollo efectivo** (a razón de 2 horas por punto de historia), manteniendo la misma capacidad del sprint anterior: 64 horas totales entre los 4 integrantes del equipo durante 2 semanas (8 horas semanales por persona), con 12 horas destinadas a ceremonias Scrum.
-
----
 
 ### Velocidad del Equipo
 
@@ -489,19 +478,14 @@ Para mayor detalle de la estimación de la velocidad revisar: [CalculoVelocidad-
 
 La velocidad del Sprint 2 se mantuvo en **26 story points**, dado que la capacidad del equipo no tuvo variaciones respecto al Sprint 1 y los resultados de la iteración anterior validaron que la estimación fue precisa. Por esta razón no se realizó un nuevo cálculo de velocidad ni se requirió una nueva historia de usuario de referencia.
 
----
-
 ### Gráfica de Burndown — Sprint 2
 
 El siguiente burndown chart muestra el avance del equipo durante el Sprint 2 (27 de abril al 10 de mayo de 2025). En esta iteración el equipo mostró un mejor desempeño respecto al sprint anterior, completando el 70% del trabajo en la primera semana y finalizando todos los puntos comprometidos el **jueves 8 de mayo**, dos días antes del cierre oficial del sprint.
 <img width="1920" height="1082" alt="burndown_sprint3" src="https://github.com/user-attachments/assets/169cc91b-738d-4a5f-b249-6baa2c54791a" />
 
 
-
 - **Semana 1 (27 abr – 4 may):** el equipo completó aproximadamente el 70% del sprint (18.2 story points), con el avance más significativo entre el jueves 1 y el domingo 4 de mayo.
 - **Semana 2 (5–10 may):** se completó el 30% restante (7.8 story points), cerrando el sprint anticipadamente el **jueves 8 de mayo** con 0 puntos pendientes.
-
----
 
 ### Reflexión y Mejoras — Sprint 2
 
@@ -515,10 +499,13 @@ El equipo demostró una mejora notable respecto al Sprint 1, completando el spri
 
 En general, el Sprint 2 consolidó la velocidad del equipo en 26 story points y evidenció una madurez creciente en la planificación y ejecución, sentando una base sólida para las iteraciones siguientes.
 
+---
 
 ## 15. Reuniones Semanales
 * [Reunion Semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/oj_gomezo1_uniandes_edu_co/IQDot7os3htRQLkE5w9hJ4b6AdOkExsZyfbtFUNayuT2WPU?e=4RgVSu)
 * [Reunion Semana 8](https://uniandes-my.sharepoint.com/:v:/g/personal/oj_gomezo1_uniandes_edu_co/IQBgEYRvDT5qTqTKyWgyjcmSAWbbmVvgPj99pUc28-a03Oo?e=wTI8d4)
+
+---
 
 ## 16. Retrospectiva Sprint 3
 *   **Resultado Retrospectiva:** [Restrospectiva MIRO](https://miro.com/app/board/uXjVHfnsFdQ=/?share_link_id=658132580762)
