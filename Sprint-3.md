@@ -306,8 +306,51 @@ Para que el bot de Robo pueda navegar por los flujos de creación y comentarios 
 
 ## 12. Perfilamiento
 
-### Soporte de Resultados
+## 1. Introducción
+Para el cierre del Sprint 3, se realizó un ejercicio de perfilamiento enfocado en validar la estabilidad, fluidez y consumo de recursos de la aplicación **Vynils App**. A diferencia del Sprint anterior, donde el análisis fue atómico por cada Historia de Usuario (HU), en esta fase se optó por una metodología de **Exploración por Dispositivo (Gamas)**. Esta aproximación permite observar el comportamiento de la app en sesiones de uso real y prolongado, detectando posibles degradaciones de rendimiento o fugas de memoria en transiciones entre flujos.
 
+## 2. Metodología y Herramientas
+- **Herramienta:** Android Studio Profiler (CPU, Memory, Network).
+- **Modo de compilación:** `profileable` para obtener métricas precisas cercanas a producción.
+- **Dispositivos:** 
+    - **Kalley Black E:** Representando la gama de entrada/media (Android 11).
+    - **Samsung S23 Ultra:** Representando la gama alta (Android 14).
+
+## 3. Análisis por Dispositivo
+
+### 3.1 Kalley Black E - Foco en Escritura y Persistencia
+En este dispositivo se priorizaron las acciones que requieren mayor procesamiento lógico y de red para el envío de datos.
+
+- **Flujos ejecutados:** 
+    - Creación de un nuevo álbum (HU07).
+    - Adición de comentarios a un álbum existente (HU03).
+- **Hallazgos de CPU:** Durante la validación reactiva del formulario de álbumes, el uso de CPU se mantuvo bajo. Al presionar "Crear", se observó un pico breve (aprox. 18%) correspondiente a la serialización del objeto JSON y el inicio de la corrutina de red. El hilo principal permaneció libre en todo momento.
+- **Hallazgos de Memoria:** El uso de memoria fue constante. No se detectaron picos alarmantes al abrir el selector de fecha o los dropdowns de género y sello discográfico.
+- **Hallazgos de Red:** Se validó que la aplicación maneja correctamente los tiempos de espera (timeouts) y proporciona feedback visual (loading) mientras se procesa la creación remota.
+
+### 3.2 Samsung S23 Ultra - Foco en Visualización y Consultas Masivas
+En este dispositivo se probó la capacidad de renderizado y gestión de grandes volúmenes de datos.
+
+- **Flujos ejecutados:**
+    - Navegación por el listado de **Artistas** y consulta de detalles (HU04).
+    - Exploración de la lista de **Coleccionistas** y sus perfiles (HU05/HU06).
+    - Scroll infinito en la biblioteca de álbumes (HU01).
+- **Hallazgos de CPU:** Gracias a la implementación de `LazyColumn` con claves (`keys`), el uso de CPU durante el scroll rápido fue despreciable (< 8%), garantizando los 60-120 FPS del dispositivo.
+- **Hallazgos de Memoria:** La integración con **Glide** demostró su eficacia; a medida que se cargaban nuevas imágenes de artistas, la memoria se mantenía estable mediante el reciclaje de bitmaps. El recolector de basura (GC) actuó de forma eficiente sin causar "stuttering".
+- **Hallazgos de Red:** Las peticiones GET para obtener las listas de coleccionistas y artistas fueron rápidas y eficientes en el consumo de datos.
+
+## 4. Evidencia Técnica
+Los archivos de traza (`.trace`) contienen el registro crudo de las sesiones de perfilamiento. Por su tamaño, estos archivos se alojan externamente.
+
+| Dispositivo | Enlace a Traza (.trace) | Captura de Pantalla |
+| :--- | :--- | :--- |
+| **Kalley Black E** | [Ver Traza Completa](https://uniandes-my.sharepoint.com/:u:/g/personal/oj_gomezo1_uniandes_edu_co/IQBnP3gGTUypRpusr0mGqbEUAeGPhN6pFDBAyFllZZlCDj8?e=INci8v) | [Gráfica](https://uniandes-my.sharepoint.com/:i:/g/personal/oj_gomezo1_uniandes_edu_co/IQCr2JK3BGmnRYqjcJYCqjT4Ack-SZIOHxYaINvwEZlmJas?e=Iuig8o) |
+| **Samsung S23 Ultra** | [Ver Traza Completa](https://uniandes-my.sharepoint.com/:u:/g/personal/oj_gomezo1_uniandes_edu_co/IQD5DVkya5X2RpXj2l75oJ9MAQUwbzrniU8XPAd6I-7agX0?e=lju0gd) | [Gráfica](https://uniandes-my.sharepoint.com/:i:/g/personal/oj_gomezo1_uniandes_edu_co/IQA1ka931zdJSa8fE6gnnGuOAb7NBDiZLjd1acz0ShCbmGk?e=CRT9G2) |
+
+## 5. Conclusiones
+El perfilamiento del Sprint 3 confirma que la aplicación es robusta y eficiente. La decisión de centralizar la lógica de negocio en ViewModels asíncronos y utilizar librerías de gestión de imágenes modernas ha resultado en una experiencia de usuario fluida, independientemente de la gama del dispositivo utilizado. No se encontraron fugas de memoria ni cuellos de botella críticos en los nuevos flujos implementados.
+
+### Soporte de Resultados
 [Link Evidencia](https://uniandes-my.sharepoint.com/:f:/g/personal/oj_gomezo1_uniandes_edu_co/IgAYZB-t6luSQ4ZSqMCeTJGeAQqmxXvXtGCrndT0cCIzsr8?e=T2kFWo)
 
 ---
