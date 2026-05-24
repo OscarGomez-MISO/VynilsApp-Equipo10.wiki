@@ -306,19 +306,23 @@ Para que el bot de Robo pueda navegar por los flujos de creación y comentarios 
 
 ## 12. Perfilamiento
 
-## 1. Introducción
+### Soporte de Resultados
+[Link Evidencia](https://uniandes-my.sharepoint.com/:f:/g/personal/oj_gomezo1_uniandes_edu_co/IgAYZB-t6luSQ4ZSqMCeTJGeAQqmxXvXtGCrndT0cCIzsr8?e=T2kFWo)
+
+
+### Introducción
 Para el cierre del Sprint 3, se realizó un ejercicio de perfilamiento enfocado en validar la estabilidad, fluidez y consumo de recursos de la aplicación **Vynils App**. A diferencia del Sprint anterior, donde el análisis fue atómico por cada Historia de Usuario (HU), en esta fase se optó por una metodología de **Exploración por Dispositivo (Gamas)**. Esta aproximación permite observar el comportamiento de la app en sesiones de uso real y prolongado, detectando posibles degradaciones de rendimiento o fugas de memoria en transiciones entre flujos.
 
-## 2. Metodología y Herramientas
+###  Metodología y Herramientas
 - **Herramienta:** Android Studio Profiler (CPU, Memory, Network).
 - **Modo de compilación:** `profileable` para obtener métricas precisas cercanas a producción.
 - **Dispositivos:** 
     - **Kalley Black E:** Representando la gama de entrada/media (Android 11).
     - **Samsung S23 Ultra:** Representando la gama alta (Android 14).
 
-## 3. Análisis por Dispositivo
+### Análisis por Dispositivo
 
-### 3.1 Kalley Black E - Foco en Escritura y Persistencia
+####  Kalley Black E - Foco en Escritura y Persistencia
 En este dispositivo se priorizaron las acciones que requieren mayor procesamiento lógico y de red para el envío de datos.
 
 - **Flujos ejecutados:** 
@@ -328,7 +332,7 @@ En este dispositivo se priorizaron las acciones que requieren mayor procesamient
 - **Hallazgos de Memoria:** El uso de memoria fue constante. No se detectaron picos alarmantes al abrir el selector de fecha o los dropdowns de género y sello discográfico.
 - **Hallazgos de Red:** Se validó que la aplicación maneja correctamente los tiempos de espera (timeouts) y proporciona feedback visual (loading) mientras se procesa la creación remota.
 
-### 3.2 Samsung S23 Ultra - Foco en Visualización y Consultas Masivas
+#### Samsung S23 Ultra - Foco en Visualización y Consultas Masivas
 En este dispositivo se probó la capacidad de renderizado y gestión de grandes volúmenes de datos.
 
 - **Flujos ejecutados:**
@@ -339,7 +343,7 @@ En este dispositivo se probó la capacidad de renderizado y gestión de grandes 
 - **Hallazgos de Memoria:** La integración con **Glide** demostró su eficacia; a medida que se cargaban nuevas imágenes de artistas, la memoria se mantenía estable mediante el reciclaje de bitmaps. El recolector de basura (GC) actuó de forma eficiente sin causar "stuttering".
 - **Hallazgos de Red:** Las peticiones GET para obtener las listas de coleccionistas y artistas fueron rápidas y eficientes en el consumo de datos.
 
-## 4. Evidencia Técnica
+### Evidencia Técnica
 Los archivos de traza (`.trace`) contienen el registro crudo de las sesiones de perfilamiento. Por su tamaño, estos archivos se alojan externamente.
 
 | Dispositivo | Enlace a Traza (.trace) | Captura de Pantalla |
@@ -347,11 +351,8 @@ Los archivos de traza (`.trace`) contienen el registro crudo de las sesiones de 
 | **Kalley Black E** | [Ver Traza Completa](https://uniandes-my.sharepoint.com/:u:/g/personal/oj_gomezo1_uniandes_edu_co/IQBnP3gGTUypRpusr0mGqbEUAeGPhN6pFDBAyFllZZlCDj8?e=INci8v) | [Gráfica](https://uniandes-my.sharepoint.com/:i:/g/personal/oj_gomezo1_uniandes_edu_co/IQCr2JK3BGmnRYqjcJYCqjT4Ack-SZIOHxYaINvwEZlmJas?e=Iuig8o) |
 | **Samsung S23 Ultra** | [Ver Traza Completa](https://uniandes-my.sharepoint.com/:u:/g/personal/oj_gomezo1_uniandes_edu_co/IQD5DVkya5X2RpXj2l75oJ9MAQUwbzrniU8XPAd6I-7agX0?e=lju0gd) | [Gráfica](https://uniandes-my.sharepoint.com/:i:/g/personal/oj_gomezo1_uniandes_edu_co/IQA1ka931zdJSa8fE6gnnGuOAb7NBDiZLjd1acz0ShCbmGk?e=CRT9G2) |
 
-## 5. Conclusiones
+### Conclusiones
 El perfilamiento del Sprint 3 confirma que la aplicación es robusta y eficiente. La decisión de centralizar la lógica de negocio en ViewModels asíncronos y utilizar librerías de gestión de imágenes modernas ha resultado en una experiencia de usuario fluida, independientemente de la gama del dispositivo utilizado. No se encontraron fugas de memoria ni cuellos de botella críticos en los nuevos flujos implementados.
-
-### Soporte de Resultados
-[Link Evidencia](https://uniandes-my.sharepoint.com/:f:/g/personal/oj_gomezo1_uniandes_edu_co/IgAYZB-t6luSQ4ZSqMCeTJGeAQqmxXvXtGCrndT0cCIzsr8?e=T2kFWo)
 
 ---
 
@@ -374,10 +375,10 @@ En el Sprint 3 se continuó con la estrategia de mejora de calidad de código in
 | Duplications | 4.7% | 3.8% | ✅ -0.9% |
 
 #### Res
-<img width="1156" height="684" alt="resumengeneralsonar1sprint2" src="https://github.com/user-attachments/assets/af6a7a3b-16c9-441a-82f0-6e3c2d1c8cb7" />
+<img alt="resumengeneralsonar1sprint2" src="https://github.com/user-attachments/assets/af6a7a3b-16c9-441a-82f0-6e3c2d1c8cb7" />
 umen Sprint 2 (referencia)
 
-<img width="1172" height="439" alt="resumengeneralsonar2sprint2" src="https://github.com/user-attachments/assets/ca795477-0067-4440-87e0-8590fd97fe4d" />
+<img alt="resumengeneralsonar2sprint2" src="https://github.com/user-attachments/assets/ca795477-0067-4440-87e0-8590fd97fe4d" />
 
 ### Issues Resueltos por Archivo
 
@@ -484,7 +485,7 @@ El análisis de SonarCloud se ejecuta automáticamente en cada push a `main` med
 | Duplications | 3.8% | — |
 | Lines of Code | 4.1k | — |
 
-<img width="1138" height="278" alt="SonarSprint3" src="https://github.com/user-attachments/assets/f4b69a69-cc82-4607-9abe-302dae6084da" />
+<img alt="SonarSprint3" src="https://github.com/user-attachments/assets/f4b69a69-cc82-4607-9abe-302dae6084da" />
 
 Más información: https://sonarcloud.io/project/overview?id=OscarGomez-MISO_VynilsApp-Equipo10
 
@@ -524,7 +525,8 @@ La velocidad del Sprint 2 se mantuvo en **26 story points**, dado que la capacid
 ### Gráfica de Burndown — Sprint 2
 
 El siguiente burndown chart muestra el avance del equipo durante el Sprint 2 (27 de abril al 10 de mayo de 2025). En esta iteración el equipo mostró un mejor desempeño respecto al sprint anterior, completando el 70% del trabajo en la primera semana y finalizando todos los puntos comprometidos el **jueves 8 de mayo**, dos días antes del cierre oficial del sprint.
-<img width="1920" height="1082" alt="burndown_sprint3" src="https://github.com/user-attachments/assets/169cc91b-738d-4a5f-b249-6baa2c54791a" />
+
+<img alt="burndown_sprint3" src="https://github.com/user-attachments/assets/169cc91b-738d-4a5f-b249-6baa2c54791a" />
 
 
 - **Semana 1 (27 abr – 4 may):** el equipo completó aproximadamente el 70% del sprint (18.2 story points), con el avance más significativo entre el jueves 1 y el domingo 4 de mayo.
@@ -552,7 +554,7 @@ En general, el Sprint 2 consolidó la velocidad del equipo en 26 story points y 
 
 ## 16. Retrospectiva Sprint 3
 *   **Resultado Retrospectiva:** [Restrospectiva MIRO](https://miro.com/app/board/uXjVHfnsFdQ=/?share_link_id=658132580762)
-<img width="1339" height="746" alt="Retrospectiva-Sprint2-Equipo10" src="https://github.com/user-attachments/assets/e4bd8ce5-9c56-4671-836e-5c50ff20a58a" />
+<img alt="Retrospectiva-Sprint2-Equipo10" src="https://github.com/user-attachments/assets/e4bd8ce5-9c56-4671-836e-5c50ff20a58a" />
 
 
 - Como equipo, realizar consultas en Slack para tener claridad sobre lo que se espera en cada una de las rúbricas y evitar comentarios como el del Sprint 2, donde se indicó que no se encontraban las gráficas del profiler esperadas.
