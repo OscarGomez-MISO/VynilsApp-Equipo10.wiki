@@ -224,6 +224,10 @@ Para el Sprint 3, la estrategia se diversificó incorporando pruebas no funciona
 
 ## 10. Análisis de Accesibilidad 
 
+### Soporte de Resultados
+
+[Link Evidencia](https://uniandes-my.sharepoint.com/:f:/g/personal/oj_gomezo1_uniandes_edu_co/IgBOmRTkDi6uSb4Np_1WEYbWAYe1bhasV-YPkla1TENWY6E?e=4Z4p7h)
+
 ### Primer Análisis - AccesibilityScanner
 Se detectaron inicialmente **198 sugerencias** (Samsung S26 Ultra):
 *   Contraste de texto: 114 sugerencias.
@@ -257,11 +261,21 @@ El proceso de auditoría con Accessibility Scanner permitió transformar la apli
 ## 11. Pruebas Exploratorias 
 
 ### 11.1 Monkeys (Local)
+
+#### Soporte de Resultados
+
+[Link Evidencia](https://uniandes-my.sharepoint.com/:f:/g/personal/oj_gomezo1_uniandes_edu_co/IgAliWdUXaH5TIkmRUXaksURAQqQEyNobF9bVlKv1tcb2vg?e=gyu2Zf)
+
 Se realizaron pruebas de estrés con Adb Monkey superando los 10,000 eventos sin detectar crashes inesperados en los flujos principales.
 
 <img alt="Monkey Testing" src="https://github.com/user-attachments/assets/ccac86d4-040e-4478-865f-6857c348729a" />
 
 ### 11.2 Firebase Test Lab (Robo Test)
+
+#### Soporte de Resultados
+
+[Link Evidencia](https://uniandes-my.sharepoint.com/:f:/g/personal/oj_gomezo1_uniandes_edu_co/IgC2QFVfTu0pRK2bq3LIkjpzARHTovE3RNMQesj0QVo0_xE?e=VvxMJc)
+
 Se ejecutó un **Robo Test** exhaustivo en la nube para validar la estabilidad en dispositivos reales y diferentes niveles de API, asegurando que la navegación automática no detectara anomalías o regresiones.
 
 #### Directivas de Robo Test para Réplica
@@ -290,10 +304,16 @@ Para que el bot de Robo pueda navegar por los flujos de creación y comentarios 
 
 ---
 
-## 12. Calidad en código - SonarCloud
-# Reporte Calidad de Código SonarQube - Sprint 3
+## 12. Perfilamiento
 
-## 11. Calidad en código - SonarQube
+### Soporte de Resultados
+
+[Link Evidencia](https://uniandes-my.sharepoint.com/:f:/g/personal/oj_gomezo1_uniandes_edu_co/IgAYZB-t6luSQ4ZSqMCeTJGeAQqmxXvXtGCrndT0cCIzsr8?e=T2kFWo)
+
+
+## 13. Calidad en código - SonarCloud
+
+### Reporte Calidad de Código SonarQube - Sprint 3
 
 En el Sprint 3 se continuó con la estrategia de mejora de calidad de código iniciada en el Sprint 2, profundizando en la resolución de issues detectados por SonarCloud. El enfoque estuvo en reducir la complejidad cognitiva, eliminar dispatchers hardcodeados, adoptar extensiones KTX de Android y resolver los Security Hotspots relacionados con la verificación de dependencias. El Quality Gate finalizó en estado **Passed**.
 
@@ -319,7 +339,7 @@ umen Sprint 2 (referencia)
 
 ---
 
-### 11.1. Issues Resueltos por Archivo
+### Issues Resueltos por Archivo
 
 #### `ui/albums/albumDetail/AlbumDetailScreen.kt`
 | # | Issue | Resolución |
@@ -388,27 +408,27 @@ umen Sprint 2 (referencia)
 
 ---
 
-### 11.2. Monitoreo de Cobertura
+### Monitoreo de Cobertura
 
 - **Cobertura total:** 79.4% (medida con JaCoCo integrado a SonarCloud)
 - Pruebas unitarias cubren ViewModels, Repositories y casos de uso principales
 - Las pantallas UI (`*Screen.kt`) están excluidas del análisis de cobertura (`sonar.coverage.exclusions`)
 
-### 11.3. Análisis de Seguridad
+### Análisis de Seguridad
 
 - **Security:** Rating A — 0 vulnerabilidades
 - **Reliability:** Rating A — 0 bugs
 - **Security Hotspots Reviewed:** 100% — todos los hotspots revisados y marcados como seguros en SonarCloud
 - Los hotspots de verificación de dependencias fueron resueltos con `gradle.lockfile` y `verification-metadata.xml`
 
-### 11.4. Mantenibilidad
+### Mantenibilidad
 
 - **Rating A** en mantenibilidad
 - 16 code smells restantes (ninguno crítico)
 - Reducción de complejidad cognitiva en `AlbumDetailScreen` (33 → 15) y `CommentViewModel` (23 → 15)
 - Duplicaciones: 3.8% (mejoró vs 4.7% en Sprint 2)
 
-### 11.5. Integración Continua
+### Integración Continua
 
 El análisis de SonarCloud se ejecuta automáticamente en cada push a `main` mediante el workflow de GitHub Actions. En el Sprint 3 se corrigió adicionalmente el permiso `contents: read` moviéndolo del nivel workflow al nivel job (principio de mínimo privilegio).
 
@@ -436,7 +456,7 @@ Más información: https://sonarcloud.io/project/overview?id=OscarGomez-MISO_Vyn
 
 
 
-## 13. Calculo Velocidad Iteracion 2 y Burndown chart
+## 14. Calculo Velocidad Iteracion 2 y Burndown chart
 
 ### Historias de Usuario Seleccionadas
 
@@ -495,11 +515,12 @@ El equipo demostró una mejora notable respecto al Sprint 1, completando el spri
 
 En general, el Sprint 2 consolidó la velocidad del equipo en 26 story points y evidenció una madurez creciente en la planificación y ejecución, sentando una base sólida para las iteraciones siguientes.
 
-## 14. Reuniones Semanales
+
+## 15. Reuniones Semanales
 * [Reunion Semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/oj_gomezo1_uniandes_edu_co/IQDot7os3htRQLkE5w9hJ4b6AdOkExsZyfbtFUNayuT2WPU?e=4RgVSu)
 * [Reunion Semana 8](https://uniandes-my.sharepoint.com/:v:/g/personal/oj_gomezo1_uniandes_edu_co/IQBgEYRvDT5qTqTKyWgyjcmSAWbbmVvgPj99pUc28-a03Oo?e=wTI8d4)
 
-## 15. Retrospectiva Sprint 3
+## 16. Retrospectiva Sprint 3
 *   **Resultado Retrospectiva:** [Restrospectiva MIRO](https://miro.com/app/board/uXjVHfnsFdQ=/?share_link_id=658132580762)
 <img width="1339" height="746" alt="Retrospectiva-Sprint2-Equipo10" src="https://github.com/user-attachments/assets/e4bd8ce5-9c56-4671-836e-5c50ff20a58a" />
 
